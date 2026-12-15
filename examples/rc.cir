@@ -1,0 +1,7 @@
+* ChipSkills RC
+V1 in 0 PULSE(0 1 0 1n 1n 2m 4m)
+R1 in out {{r_ohm}}
+C1 out 0 {{c_nf}}n
+.tran 0.2u 500u
+.meas tran v100 FIND v(out) AT=100u
+.end

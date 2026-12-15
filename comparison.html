@@ -1,0 +1,1267 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline';base-uri 'none';form-action 'none'"><title>芯构 · 仿真对照报告</title><style>*{box-sizing:border-box}body{margin:0;background:#edf2f0;color:#193d35;font:15px/1.6 "Segoe UI","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}main{max-width:960px;margin:28px auto;background:white;border:1px solid #dae5df;border-radius:16px;overflow:hidden}header,section,footer,nav{padding:22px 36px}header{background:#103e35;color:white;padding-block:28px}header .line{color:#bde1d2;font-size:14px}.line,nav,.meta,.plotTitle{display:flex;align-items:center;gap:18px;flex-wrap:wrap}.line{justify-content:space-between}h1{margin:24px 0 4px;font-size:29px;line-height:1.35}h2{font-size:19px;margin:0}h3{font-size:16px;margin:24px 0 8px}.meta{margin-top:20px;border-top:1px solid #447168;padding-top:15px}.meta span{flex:1;color:#bddad1;font-size:13px}.meta b{display:block;font-size:22px;font-weight:600;color:white}nav{gap:8px;padding-bottom:0}button{background:white;border:1px solid #cadad3;color:#235647;font:inherit;padding:6px 19px;border-radius:7px;cursor:pointer}button[aria-pressed=true]{background:#126551;color:white;border-color:#126551}table{white-space:nowrap;width:100%;border-collapse:collapse;text-align:right;font-size:14px}th,td{padding:8px 14px;border-bottom:1px solid #e5eeea}th:first-child,td:first-child{text-align:left}th{background:#f1f6f3;font-weight:500}.compareScroll{overflow:auto;margin-top:12px}.miss{color:#a23d22;background:#fff2e8;font-weight:650}.pass{color:#08745d;font-weight:650}.baseline{color:#b05223}.plotTitle{margin-top:22px;font-size:14px}.plotTitle span:last-child{margin-left:auto}svg{display:block;width:100%;fill:#57776d;font-size:13px}summary{cursor:pointer;color:#18614f;padding:8px 0;border-top:1px solid #e0ebe5}pre{max-height:360px;overflow:auto;background:#f4f7f6;padding:12px;font-size:12px}.note,small,footer{color:#637970;font-size:13px}footer{overflow-wrap:anywhere;background:#f4f8f5}footer h3{margin:0 0 8px}@media(max-width:650px){main{margin:0;border-radius:0}header,section,footer,nav{padding:16px}nav{padding-bottom:0}h1{font-size:23px}.meta{gap:10px}.meta b{font-size:16px}.meta span{flex:auto}.line,.plotTitle{gap:7px;font-size:12px}td,th{font-size:12px;padding:7px 6px}svg{font-size:18px}button{font-size:13px}}</style><body><main><header><div class="line"><strong>芯构　/　ChipSkills</strong><span>仿真对照报告　·　1.0</span></div><h1>运放失效诊断与复测</h1><div>补偿电容 · pF　2 → 2.5</div><div class="meta"><span>工况通过<b>2 / 3 → 3 / 3</b></span><span>逐项通过<b>20 / 21 → 21 / 21</b></span><span>两轮分析<b>12 次</b></span></div></header><nav><button aria-pressed="false">5 pF</button><button aria-pressed="false">8 pF</button><button aria-pressed="true">16 pF</button></nav><section hidden><div class="line"><h2>5 pF　逐项验收</h2><span>通过 → 通过</span></div><div class="compareScroll"><table><thead><tr><th>验收指标</th><th>门限</th><th>基线</th><th>复测</th><th>复测裕量</th></tr></thead><tbody><tr><td>低频增益 · dB</td><td>≥ 50</td><td class="">103.213</td><td class="pass">103.212</td><td>+53.212</td></tr><tr><td>交越频率 · MHz</td><td>≥ 5</td><td class="">15.5007</td><td class="pass">12.4798</td><td>+7.4798</td></tr><tr><td>相位裕度 · °</td><td>≥ 60</td><td class="">74.7986</td><td class="pass">76.8412</td><td>+16.8412</td></tr><tr><td>正超调 · %</td><td>≤ 6</td><td class="">0</td><td class="pass">0</td><td>+6</td></tr><tr><td>窗口误差 · %</td><td>≤ 0.1</td><td class="">0.001</td><td class="pass">0.001</td><td>+0.099</td></tr><tr><td>静态功耗 · µW</td><td>≤ 400</td><td class="">218.167</td><td class="pass">218.167</td><td>+181.833</td></tr><tr><td>偏置误差 · mV</td><td>≤ 5</td><td class="">0</td><td class="pass">0</td><td>+5</td></tr></tbody></table></div><p class="note">裕量为实测值与门限在合格方向上的差值。负数表示未达到要求。</p><div class="plotTitle"><b>输出电压 / V</b><span class="baseline">● 基线</span><span class="pass">● 复测</span><span>时间 / ns</span></div><svg viewBox="0 0 765 237" role="img" aria-label="两轮输出电压取样对比"><path d="M64 185.93103448275855H744" stroke="#dce7e2"/><text x="52" y="189.93103448275855" text-anchor="end">0.900</text><text x="64" y="222" text-anchor="middle">10</text><path d="M64 148.21551724137922H744" stroke="#dce7e2"/><text x="52" y="152.21551724137922" text-anchor="end">0.925</text><text x="235.17241379310346" y="222" text-anchor="middle">83</text><path d="M64 110.49999999999991H744" stroke="#dce7e2"/><text x="52" y="114.49999999999991" text-anchor="end">0.950</text><text x="404" y="222" text-anchor="middle">155</text><path d="M64 72.78448275862061H744" stroke="#dce7e2"/><text x="52" y="76.78448275862061" text-anchor="end">0.975</text><text x="575.1724137931035" y="222" text-anchor="middle">228</text><path d="M64 35.06896551724128H744" stroke="#dce7e2"/><text x="52" y="39.06896551724128" text-anchor="end">1.000</text><text x="744" y="222" text-anchor="middle">300</text><polyline fill="none" stroke="#bd602c" stroke-width="2.5" points="64,185.93103448275855 68.6896551724138,184.79201447186884 75.72413793103448,165.0560412500676 87.44827586206897,122.04785254749093 99.17241379310344,85.34274411709632 110.89655172413794,61.359961185818634 122.62068965517241,47.954223680167786 134.3448275862069,41.12161225060518 146.0689655172414,37.83429489467295 157.79310344827587,36.31057276089996 169.51724137931035,35.61961757548596 181.24137931034483,35.31185587717931 192.9655172413793,35.17607865733811 204.68965517241378,35.11573322629769 216.41379310344828,35.08857778232934 228.13793103448276,35.078017331897314 239.86206896551724,35.071982788793235 251.58620689655172,35.07047415301716 263.3103448275862,35.06896551724128 275.0344827586207,35.06896551724128 298.48275862068965,35.06896551724128 321.9310344827586,35.06896551724128 345.37931034482756,35.06896551724128 368.82758620689657,35.06896551724128 392.2758620689655,35.06896551724128 415.7241379310345,35.06896551724128 462.62068965517244,35.06896551724128 509.51724137931035,35.06896551724128 556.4137931034483,35.06896551724128 603.3103448275862,35.06896551724128 650.2068965517242,35.06896551724128 697.1034482758621,35.06896551724128 744,35.06896551724128"/><circle cx="64" cy="185.93103448275855" r="2.8" fill="#bd602c"><title>10 ns · 0.9 V</title></circle><circle cx="68.6896551724138" cy="184.79201447186884" r="2.8" fill="#bd602c"><title>12 ns · 0.900755 V</title></circle><circle cx="75.72413793103448" cy="165.0560412500676" r="2.8" fill="#bd602c"><title>15 ns · 0.913837 V</title></circle><circle cx="87.44827586206897" cy="122.04785254749093" r="2.8" fill="#bd602c"><title>20 ns · 0.942345 V</title></circle><circle cx="99.17241379310344" cy="85.34274411709632" r="2.8" fill="#bd602c"><title>25 ns · 0.966675 V</title></circle><circle cx="110.89655172413794" cy="61.359961185818634" r="2.8" fill="#bd602c"><title>30 ns · 0.982572 V</title></circle><circle cx="122.62068965517241" cy="47.954223680167786" r="2.8" fill="#bd602c"><title>35 ns · 0.991458 V</title></circle><circle cx="134.3448275862069" cy="41.12161225060518" r="2.8" fill="#bd602c"><title>40 ns · 0.995987 V</title></circle><circle cx="146.0689655172414" cy="37.83429489467295" r="2.8" fill="#bd602c"><title>45 ns · 0.998166 V</title></circle><circle cx="157.79310344827587" cy="36.31057276089996" r="2.8" fill="#bd602c"><title>50 ns · 0.999176 V</title></circle><circle cx="169.51724137931035" cy="35.61961757548596" r="2.8" fill="#bd602c"><title>55 ns · 0.999634 V</title></circle><circle cx="181.24137931034483" cy="35.31185587717931" r="2.8" fill="#bd602c"><title>60 ns · 0.999838 V</title></circle><circle cx="192.9655172413793" cy="35.17607865733811" r="2.8" fill="#bd602c"><title>65 ns · 0.999928 V</title></circle><circle cx="204.68965517241378" cy="35.11573322629769" r="2.8" fill="#bd602c"><title>70 ns · 0.999968 V</title></circle><circle cx="216.41379310344828" cy="35.08857778232934" r="2.8" fill="#bd602c"><title>75 ns · 0.999986 V</title></circle><circle cx="228.13793103448276" cy="35.078017331897314" r="2.8" fill="#bd602c"><title>80 ns · 0.999993 V</title></circle><circle cx="239.86206896551724" cy="35.071982788793235" r="2.8" fill="#bd602c"><title>85 ns · 0.999997 V</title></circle><circle cx="251.58620689655172" cy="35.07047415301716" r="2.8" fill="#bd602c"><title>90 ns · 0.999998 V</title></circle><circle cx="263.3103448275862" cy="35.06896551724128" r="2.8" fill="#bd602c"><title>95 ns · 0.999999 V</title></circle><circle cx="275.0344827586207" cy="35.06896551724128" r="2.8" fill="#bd602c"><title>100 ns · 0.999999 V</title></circle><circle cx="298.48275862068965" cy="35.06896551724128" r="2.8" fill="#bd602c"><title>110 ns · 0.999999 V</title></circle><circle cx="321.9310344827586" cy="35.06896551724128" r="2.8" fill="#bd602c"><title>120 ns · 0.999999 V</title></circle><circle cx="345.37931034482756" cy="35.06896551724128" r="2.8" fill="#bd602c"><title>130 ns · 0.999999 V</title></circle><circle cx="368.82758620689657" cy="35.06896551724128" r="2.8" fill="#bd602c"><title>140 ns · 0.999999 V</title></circle><circle cx="392.2758620689655" cy="35.06896551724128" r="2.8" fill="#bd602c"><title>150 ns · 0.999999 V</title></circle><circle cx="415.7241379310345" cy="35.06896551724128" r="2.8" fill="#bd602c"><title>160 ns · 0.999999 V</title></circle><circle cx="462.62068965517244" cy="35.06896551724128" r="2.8" fill="#bd602c"><title>180 ns · 0.999999 V</title></circle><circle cx="509.51724137931035" cy="35.06896551724128" r="2.8" fill="#bd602c"><title>200 ns · 0.999999 V</title></circle><circle cx="556.4137931034483" cy="35.06896551724128" r="2.8" fill="#bd602c"><title>220 ns · 0.999999 V</title></circle><circle cx="603.3103448275862" cy="35.06896551724128" r="2.8" fill="#bd602c"><title>240 ns · 0.999999 V</title></circle><circle cx="650.2068965517242" cy="35.06896551724128" r="2.8" fill="#bd602c"><title>260 ns · 0.999999 V</title></circle><circle cx="697.1034482758621" cy="35.06896551724128" r="2.8" fill="#bd602c"><title>280 ns · 0.999999 V</title></circle><circle cx="744" cy="35.06896551724128" r="2.8" fill="#bd602c"><title>300 ns · 0.999999 V</title></circle><polyline fill="none" stroke="#08745d" stroke-width="2.5" points="64,185.93103448275855 68.6896551724138,185.84202497197373 75.72413793103448,170.588208640707 87.44827586206897,135.9318275941379 99.17241379310344,103.22309533440156 110.89655172413794,78.09073194180213 122.62068965517241,61.07784629570415 134.3448275862069,50.39217909420461 146.0689655172414,43.960864781061446 157.79310344827587,40.18474943370103 169.51724137931035,37.997227558482365 181.24137931034483,36.740533957063604 192.9655172413793,36.02091469190535 204.68965517241378,35.61056576082993 216.41379310344828,35.37672721554793 228.13793103448276,35.243967267258824 239.86206896551724,35.16853547845818 251.58620689655172,35.1247850409537 263.3103448275862,35.100646868537495 275.0344827586207,35.08706914655346 298.48275862068965,35.07500006034536 321.9310344827586,35.07047415301716 345.37931034482756,35.06896551724128 368.82758620689657,35.06896551724128 392.2758620689655,35.06896551724128 415.7241379310345,35.06896551724128 462.62068965517244,35.06896551724128 509.51724137931035,35.06896551724128 556.4137931034483,35.06896551724128 603.3103448275862,35.06896551724128 650.2068965517242,35.06896551724128 697.1034482758621,35.06896551724128 744,35.06896551724128"/><circle cx="64" cy="185.93103448275855" r="2.8" fill="#08745d"><title>10 ns · 0.9 V</title></circle><circle cx="68.6896551724138" cy="185.84202497197373" r="2.8" fill="#08745d"><title>12 ns · 0.900059 V</title></circle><circle cx="75.72413793103448" cy="170.588208640707" r="2.8" fill="#08745d"><title>15 ns · 0.91017 V</title></circle><circle cx="87.44827586206897" cy="135.9318275941379" r="2.8" fill="#08745d"><title>20 ns · 0.933142 V</title></circle><circle cx="99.17241379310344" cy="103.22309533440156" r="2.8" fill="#08745d"><title>25 ns · 0.954823 V</title></circle><circle cx="110.89655172413794" cy="78.09073194180213" r="2.8" fill="#08745d"><title>30 ns · 0.971482 V</title></circle><circle cx="122.62068965517241" cy="61.07784629570415" r="2.8" fill="#08745d"><title>35 ns · 0.982759 V</title></circle><circle cx="134.3448275862069" cy="50.39217909420461" r="2.8" fill="#08745d"><title>40 ns · 0.989842 V</title></circle><circle cx="146.0689655172414" cy="43.960864781061446" r="2.8" fill="#08745d"><title>45 ns · 0.994105 V</title></circle><circle cx="157.79310344827587" cy="40.18474943370103" r="2.8" fill="#08745d"><title>50 ns · 0.996608 V</title></circle><circle cx="169.51724137931035" cy="37.997227558482365" r="2.8" fill="#08745d"><title>55 ns · 0.998058 V</title></circle><circle cx="181.24137931034483" cy="36.740533957063604" r="2.8" fill="#08745d"><title>60 ns · 0.998891 V</title></circle><circle cx="192.9655172413793" cy="36.02091469190535" r="2.8" fill="#08745d"><title>65 ns · 0.999368 V</title></circle><circle cx="204.68965517241378" cy="35.61056576082993" r="2.8" fill="#08745d"><title>70 ns · 0.99964 V</title></circle><circle cx="216.41379310344828" cy="35.37672721554793" r="2.8" fill="#08745d"><title>75 ns · 0.999795 V</title></circle><circle cx="228.13793103448276" cy="35.243967267258824" r="2.8" fill="#08745d"><title>80 ns · 0.999883 V</title></circle><circle cx="239.86206896551724" cy="35.16853547845818" r="2.8" fill="#08745d"><title>85 ns · 0.999933 V</title></circle><circle cx="251.58620689655172" cy="35.1247850409537" r="2.8" fill="#08745d"><title>90 ns · 0.999962 V</title></circle><circle cx="263.3103448275862" cy="35.100646868537495" r="2.8" fill="#08745d"><title>95 ns · 0.999978 V</title></circle><circle cx="275.0344827586207" cy="35.08706914655346" r="2.8" fill="#08745d"><title>100 ns · 0.999987 V</title></circle><circle cx="298.48275862068965" cy="35.07500006034536" r="2.8" fill="#08745d"><title>110 ns · 0.999995 V</title></circle><circle cx="321.9310344827586" cy="35.07047415301716" r="2.8" fill="#08745d"><title>120 ns · 0.999998 V</title></circle><circle cx="345.37931034482756" cy="35.06896551724128" r="2.8" fill="#08745d"><title>130 ns · 0.999999 V</title></circle><circle cx="368.82758620689657" cy="35.06896551724128" r="2.8" fill="#08745d"><title>140 ns · 0.999999 V</title></circle><circle cx="392.2758620689655" cy="35.06896551724128" r="2.8" fill="#08745d"><title>150 ns · 0.999999 V</title></circle><circle cx="415.7241379310345" cy="35.06896551724128" r="2.8" fill="#08745d"><title>160 ns · 0.999999 V</title></circle><circle cx="462.62068965517244" cy="35.06896551724128" r="2.8" fill="#08745d"><title>180 ns · 0.999999 V</title></circle><circle cx="509.51724137931035" cy="35.06896551724128" r="2.8" fill="#08745d"><title>200 ns · 0.999999 V</title></circle><circle cx="556.4137931034483" cy="35.06896551724128" r="2.8" fill="#08745d"><title>220 ns · 0.999999 V</title></circle><circle cx="603.3103448275862" cy="35.06896551724128" r="2.8" fill="#08745d"><title>240 ns · 0.999999 V</title></circle><circle cx="650.2068965517242" cy="35.06896551724128" r="2.8" fill="#08745d"><title>260 ns · 0.999999 V</title></circle><circle cx="697.1034482758621" cy="35.06896551724128" r="2.8" fill="#08745d"><title>280 ns · 0.999999 V</title></circle><circle cx="744" cy="35.06896551724128" r="2.8" fill="#08745d"><title>300 ns · 0.999999 V</title></circle></svg><small>圆点为 .meas 采样值，连线仅显示趋势。峰值与窗口误差按独立测量判定。</small><h3>原始网表与日志</h3><details><summary>基线　5 pF　·　日志 1</summary><pre>ChipSkills | sandboxed run
+.temp 27
+.options reltol=1e-6 vntol=1e-9 abstol=1e-14
+.model Tn NMOS (LEVEL=1 VTO=0.45 KP=200u LAMBDA=0.04)
+.model Tp PMOS (LEVEL=1 VTO=-0.45 KP=100u LAMBDA=0.04)
+VDD rail 0 1.8
+Iref rail bias 12u
+M8 bias bias 0 0 Tn W=10u L=1u
+M5 tail bias 0 0 Tn W=10u L=1u
+M1 vd vm tail 0 Tn W=16u L=1u
+M2 vx vp tail 0 Tn W=16u L=1u
+M3 vd vd rail rail Tp W=20u L=1u
+M4 vx vd rail rail Tp W=20u L=1u
+M6 out vx rail rail Tp W=320u L=1u
+M7 out bias 0 0 Tn W=80u L=1u
+CC vx out 2p
+CL out 0 5p
+VIN vp 0 DC 0.9 AC 1
+Ebuf sense 0 out 0 1
+Rfb sense vm 1Meg
+Cfb vm 0 10k
+.ac dec 200 1 1G
+.meas ac vlow FIND v(out) AT=1
+.meas ac gain_db FIND vdb(out) AT=1
+.meas ac cross_hz WHEN vdb(out)=0 FALL=1
+.meas ac phase_rad FIND vp(out) WHEN vdb(out)=0 FALL=1
+.end
+
+Warning: can&#39;t find the initialization file spinit.
+
+Note: No compatibility mode selected!
+
+
+Circuit: chipskills | sandboxed run
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  1.00000e+00
+No. of Data Rows : 1801
+
+  Measurements for AC Analysis
+
+vlow                =  1.44748e+05
+gain_db             =  1.03213e+02
+cross_hz            =   1.55007e+07
+phase_rad           =  -1.83611e+00
+
+
+Total analysis time (seconds) = 0.0931
+
+Total elapsed time (seconds) = 0.130 
+
+Total DRAM available =  256.000 MB.
+DRAM currently available =  128.000 MB.
+Maximum ngspice program size = 0 bytes.
+Current ngspice program size = 0 bytes.
+fopen(&quot;/proc/%d/statm&quot;): No such file or directory
+
+Shared ngspice pages = 0 bytes.
+Text (code) pages = 0 bytes.
+Stack = 0 bytes.
+Library pages = 0 bytes.
+</pre></details><details><summary>基线　5 pF　·　日志 2</summary><pre>ChipSkills | sandboxed run
+.temp 27
+.options reltol=1e-6 vntol=1e-9 abstol=1e-14
+.model Tn NMOS (LEVEL=1 VTO=0.45 KP=200u LAMBDA=0.04)
+.model Tp PMOS (LEVEL=1 VTO=-0.45 KP=100u LAMBDA=0.04)
+VDD rail 0 1.8
+Iref rail bias 12u
+M8 bias bias 0 0 Tn W=10u L=1u
+M5 tail bias 0 0 Tn W=10u L=1u
+M1 vd out tail 0 Tn W=16u L=1u
+M2 vx vp tail 0 Tn W=16u L=1u
+M3 vd vd rail rail Tp W=20u L=1u
+M4 vx vd rail rail Tp W=20u L=1u
+M6 out vx rail rail Tp W=320u L=1u
+M7 out bias 0 0 Tn W=80u L=1u
+CC vx out 2p
+CL out 0 5p
+VIN vp 0 PWL(0 0.9 10n 0.9 11n 1 310n 1)
+.tran 0.1n 310n 0 0.1n
+.meas tran peak_v MAX v(out) FROM=10n TO=300n
+.meas tran late_hi_v MAX v(out) FROM=200n TO=300n
+.meas tran late_lo_v MIN v(out) FROM=200n TO=300n
+.meas tran idle_v FIND v(out) AT=5n
+.meas tran idle_a FIND i(VDD) AT=5n
+.meas tran out_10ns FIND v(out) AT=10n
+.meas tran out_12ns FIND v(out) AT=12n
+.meas tran out_15ns FIND v(out) AT=15n
+.meas tran out_20ns FIND v(out) AT=20n
+.meas tran out_25ns FIND v(out) AT=25n
+.meas tran out_30ns FIND v(out) AT=30n
+.meas tran out_35ns FIND v(out) AT=35n
+.meas tran out_40ns FIND v(out) AT=40n
+.meas tran out_45ns FIND v(out) AT=45n
+.meas tran out_50ns FIND v(out) AT=50n
+.meas tran out_55ns FIND v(out) AT=55n
+.meas tran out_60ns FIND v(out) AT=60n
+.meas tran out_65ns FIND v(out) AT=65n
+.meas tran out_70ns FIND v(out) AT=70n
+.meas tran out_75ns FIND v(out) AT=75n
+.meas tran out_80ns FIND v(out) AT=80n
+.meas tran out_85ns FIND v(out) AT=85n
+.meas tran out_90ns FIND v(out) AT=90n
+.meas tran out_95ns FIND v(out) AT=95n
+.meas tran out_100ns FIND v(out) AT=100n
+.meas tran out_110ns FIND v(out) AT=110n
+.meas tran out_120ns FIND v(out) AT=120n
+.meas tran out_130ns FIND v(out) AT=130n
+.meas tran out_140ns FIND v(out) AT=140n
+.meas tran out_150ns FIND v(out) AT=150n
+.meas tran out_160ns FIND v(out) AT=160n
+.meas tran out_180ns FIND v(out) AT=180n
+.meas tran out_200ns FIND v(out) AT=200n
+.meas tran out_220ns FIND v(out) AT=220n
+.meas tran out_240ns FIND v(out) AT=240n
+.meas tran out_260ns FIND v(out) AT=260n
+.meas tran out_280ns FIND v(out) AT=280n
+.meas tran out_300ns FIND v(out) AT=300n
+.end
+
+Warning: can&#39;t find the initialization file spinit.
+
+Note: No compatibility mode selected!
+
+
+Circuit: chipskills | sandboxed run
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+rail                                       1.8
+bias                                  0.558341
+tail                                  0.390015
+vd                                      1.2736
+out                                        0.9
+vx                                     1.27339
+vp                                         0.9
+vin#branch                                   0
+vdd#branch                        -0.000121204
+
+ Reference value :  0.00000e+00 Reference value :  2.83750e-07
+No. of Data Rows : 3114
+
+  Measurements for Transient Analysis
+
+peak_v              =  9.99999e-01 at=  2.09450e-07
+late_hi_v           =  9.99999e-01 at=  2.09450e-07
+late_lo_v           =  9.99999e-01 at=  2.00050e-07
+idle_v              =  9.00000e-01
+idle_a              =  -1.21204e-04
+out_10ns            =  9.00000e-01
+out_12ns            =  9.00755e-01
+out_15ns            =  9.13837e-01
+out_20ns            =  9.42345e-01
+out_25ns            =  9.66675e-01
+out_30ns            =  9.82572e-01
+out_35ns            =  9.91458e-01
+out_40ns            =  9.95987e-01
+out_45ns            =  9.98166e-01
+out_50ns            =  9.99176e-01
+out_55ns            =  9.99634e-01
+out_60ns            =  9.99838e-01
+out_65ns            =  9.99928e-01
+out_70ns            =  9.99968e-01
+out_75ns            =  9.99986e-01
+out_80ns            =  9.99993e-01
+out_85ns            =  9.99997e-01
+out_90ns            =  9.99998e-01
+out_95ns            =  9.99999e-01
+out_100ns           =  9.99999e-01
+out_110ns           =  9.99999e-01
+out_120ns           =  9.99999e-01
+out_130ns           =  9.99999e-01
+out_140ns           =  9.99999e-01
+out_150ns           =  9.99999e-01
+out_160ns           =  9.99999e-01
+out_180ns           =  9.99999e-01
+out_200ns           =  9.99999e-01
+out_220ns           =  9.99999e-01
+out_240ns           =  9.99999e-01
+out_260ns           =  9.99999e-01
+out_280ns           =  9.99999e-01
+out_300ns           =  9.99999e-01
+
+
+Total analysis time (seconds) = 0.3086
+
+Total elapsed time (seconds) = 0.420 
+
+Total DRAM available =  256.000 MB.
+DRAM currently available =  128.000 MB.
+Maximum ngspice program size = 0 bytes.
+Current ngspice program size = 0 bytes.
+fopen(&quot;/proc/%d/statm&quot;): No such file or directory
+
+Shared ngspice pages = 0 bytes.
+Text (code) pages = 0 bytes.
+Stack = 0 bytes.
+Library pages = 0 bytes.
+</pre></details><details><summary>复测　5 pF　·　日志 7</summary><pre>ChipSkills | sandboxed run
+.temp 27
+.options reltol=1e-6 vntol=1e-9 abstol=1e-14
+.model Tn NMOS (LEVEL=1 VTO=0.45 KP=200u LAMBDA=0.04)
+.model Tp PMOS (LEVEL=1 VTO=-0.45 KP=100u LAMBDA=0.04)
+VDD rail 0 1.8
+Iref rail bias 12u
+M8 bias bias 0 0 Tn W=10u L=1u
+M5 tail bias 0 0 Tn W=10u L=1u
+M1 vd vm tail 0 Tn W=16u L=1u
+M2 vx vp tail 0 Tn W=16u L=1u
+M3 vd vd rail rail Tp W=20u L=1u
+M4 vx vd rail rail Tp W=20u L=1u
+M6 out vx rail rail Tp W=320u L=1u
+M7 out bias 0 0 Tn W=80u L=1u
+CC vx out 2.5p
+CL out 0 5p
+VIN vp 0 DC 0.9 AC 1
+Ebuf sense 0 out 0 1
+Rfb sense vm 1Meg
+Cfb vm 0 10k
+.ac dec 200 1 1G
+.meas ac vlow FIND v(out) AT=1
+.meas ac gain_db FIND vdb(out) AT=1
+.meas ac cross_hz WHEN vdb(out)=0 FALL=1
+.meas ac phase_rad FIND vp(out) WHEN vdb(out)=0 FALL=1
+.end
+
+Warning: can&#39;t find the initialization file spinit.
+
+Note: No compatibility mode selected!
+
+
+Circuit: chipskills | sandboxed run
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  1.00000e+00
+No. of Data Rows : 1801
+
+  Measurements for AC Analysis
+
+vlow                =  1.44741e+05
+gain_db             =  1.03212e+02
+cross_hz            =   1.24798e+07
+phase_rad           =  -1.80046e+00
+
+
+Total analysis time (seconds) = 0.0674
+
+Total elapsed time (seconds) = 0.101 
+
+Total DRAM available =  256.000 MB.
+DRAM currently available =  128.000 MB.
+Maximum ngspice program size = 0 bytes.
+Current ngspice program size = 0 bytes.
+fopen(&quot;/proc/%d/statm&quot;): No such file or directory
+
+Shared ngspice pages = 0 bytes.
+Text (code) pages = 0 bytes.
+Stack = 0 bytes.
+Library pages = 0 bytes.
+</pre></details><details><summary>复测　5 pF　·　日志 8</summary><pre>ChipSkills | sandboxed run
+.temp 27
+.options reltol=1e-6 vntol=1e-9 abstol=1e-14
+.model Tn NMOS (LEVEL=1 VTO=0.45 KP=200u LAMBDA=0.04)
+.model Tp PMOS (LEVEL=1 VTO=-0.45 KP=100u LAMBDA=0.04)
+VDD rail 0 1.8
+Iref rail bias 12u
+M8 bias bias 0 0 Tn W=10u L=1u
+M5 tail bias 0 0 Tn W=10u L=1u
+M1 vd out tail 0 Tn W=16u L=1u
+M2 vx vp tail 0 Tn W=16u L=1u
+M3 vd vd rail rail Tp W=20u L=1u
+M4 vx vd rail rail Tp W=20u L=1u
+M6 out vx rail rail Tp W=320u L=1u
+M7 out bias 0 0 Tn W=80u L=1u
+CC vx out 2.5p
+CL out 0 5p
+VIN vp 0 PWL(0 0.9 10n 0.9 11n 1 310n 1)
+.tran 0.1n 310n 0 0.1n
+.meas tran peak_v MAX v(out) FROM=10n TO=300n
+.meas tran late_hi_v MAX v(out) FROM=200n TO=300n
+.meas tran late_lo_v MIN v(out) FROM=200n TO=300n
+.meas tran idle_v FIND v(out) AT=5n
+.meas tran idle_a FIND i(VDD) AT=5n
+.meas tran out_10ns FIND v(out) AT=10n
+.meas tran out_12ns FIND v(out) AT=12n
+.meas tran out_15ns FIND v(out) AT=15n
+.meas tran out_20ns FIND v(out) AT=20n
+.meas tran out_25ns FIND v(out) AT=25n
+.meas tran out_30ns FIND v(out) AT=30n
+.meas tran out_35ns FIND v(out) AT=35n
+.meas tran out_40ns FIND v(out) AT=40n
+.meas tran out_45ns FIND v(out) AT=45n
+.meas tran out_50ns FIND v(out) AT=50n
+.meas tran out_55ns FIND v(out) AT=55n
+.meas tran out_60ns FIND v(out) AT=60n
+.meas tran out_65ns FIND v(out) AT=65n
+.meas tran out_70ns FIND v(out) AT=70n
+.meas tran out_75ns FIND v(out) AT=75n
+.meas tran out_80ns FIND v(out) AT=80n
+.meas tran out_85ns FIND v(out) AT=85n
+.meas tran out_90ns FIND v(out) AT=90n
+.meas tran out_95ns FIND v(out) AT=95n
+.meas tran out_100ns FIND v(out) AT=100n
+.meas tran out_110ns FIND v(out) AT=110n
+.meas tran out_120ns FIND v(out) AT=120n
+.meas tran out_130ns FIND v(out) AT=130n
+.meas tran out_140ns FIND v(out) AT=140n
+.meas tran out_150ns FIND v(out) AT=150n
+.meas tran out_160ns FIND v(out) AT=160n
+.meas tran out_180ns FIND v(out) AT=180n
+.meas tran out_200ns FIND v(out) AT=200n
+.meas tran out_220ns FIND v(out) AT=220n
+.meas tran out_240ns FIND v(out) AT=240n
+.meas tran out_260ns FIND v(out) AT=260n
+.meas tran out_280ns FIND v(out) AT=280n
+.meas tran out_300ns FIND v(out) AT=300n
+.end
+
+Warning: can&#39;t find the initialization file spinit.
+
+Note: No compatibility mode selected!
+
+
+Circuit: chipskills | sandboxed run
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+rail                                       1.8
+bias                                  0.558341
+tail                                  0.390015
+vd                                      1.2736
+out                                        0.9
+vx                                     1.27339
+vp                                         0.9
+vin#branch                                   0
+vdd#branch                        -0.000121204
+
+ Reference value :  0.00000e+00
+No. of Data Rows : 3114
+
+  Measurements for Transient Analysis
+
+peak_v              =  9.99999e-01 at=  2.99950e-07
+late_hi_v           =  9.99999e-01 at=  2.99950e-07
+late_lo_v           =  9.99999e-01 at=  2.00050e-07
+idle_v              =  9.00000e-01
+idle_a              =  -1.21204e-04
+out_10ns            =  9.00000e-01
+out_12ns            =  9.00059e-01
+out_15ns            =  9.10170e-01
+out_20ns            =  9.33142e-01
+out_25ns            =  9.54823e-01
+out_30ns            =  9.71482e-01
+out_35ns            =  9.82759e-01
+out_40ns            =  9.89842e-01
+out_45ns            =  9.94105e-01
+out_50ns            =  9.96608e-01
+out_55ns            =  9.98058e-01
+out_60ns            =  9.98891e-01
+out_65ns            =  9.99368e-01
+out_70ns            =  9.99640e-01
+out_75ns            =  9.99795e-01
+out_80ns            =  9.99883e-01
+out_85ns            =  9.99933e-01
+out_90ns            =  9.99962e-01
+out_95ns            =  9.99978e-01
+out_100ns           =  9.99987e-01
+out_110ns           =  9.99995e-01
+out_120ns           =  9.99998e-01
+out_130ns           =  9.99999e-01
+out_140ns           =  9.99999e-01
+out_150ns           =  9.99999e-01
+out_160ns           =  9.99999e-01
+out_180ns           =  9.99999e-01
+out_200ns           =  9.99999e-01
+out_220ns           =  9.99999e-01
+out_240ns           =  9.99999e-01
+out_260ns           =  9.99999e-01
+out_280ns           =  9.99999e-01
+out_300ns           =  9.99999e-01
+
+
+Total analysis time (seconds) = 0.1296
+
+Total elapsed time (seconds) = 0.176 
+
+Total DRAM available =  256.000 MB.
+DRAM currently available =  128.000 MB.
+Maximum ngspice program size = 0 bytes.
+Current ngspice program size = 0 bytes.
+fopen(&quot;/proc/%d/statm&quot;): No such file or directory
+
+Shared ngspice pages = 0 bytes.
+Text (code) pages = 0 bytes.
+Stack = 0 bytes.
+Library pages = 0 bytes.
+</pre></details></section><section hidden><div class="line"><h2>8 pF　逐项验收</h2><span>通过 → 通过</span></div><div class="compareScroll"><table><thead><tr><th>验收指标</th><th>门限</th><th>基线</th><th>复测</th><th>复测裕量</th></tr></thead><tbody><tr><td>低频增益 · dB</td><td>≥ 50</td><td class="">103.213</td><td class="pass">103.212</td><td>+53.212</td></tr><tr><td>交越频率 · MHz</td><td>≥ 5</td><td class="">15.1174</td><td class="pass">12.2687</td><td>+7.2687</td></tr><tr><td>相位裕度 · °</td><td>≥ 60</td><td class="">69.1264</td><td class="pass">72.0616</td><td>+12.0616</td></tr><tr><td>正超调 · %</td><td>≤ 6</td><td class="">0.33</td><td class="pass">0.01</td><td>+5.99</td></tr><tr><td>窗口误差 · %</td><td>≤ 0.1</td><td class="">0.001</td><td class="pass">0.001</td><td>+0.099</td></tr><tr><td>静态功耗 · µW</td><td>≤ 400</td><td class="">218.167</td><td class="pass">218.167</td><td>+181.833</td></tr><tr><td>偏置误差 · mV</td><td>≤ 5</td><td class="">0</td><td class="pass">0</td><td>+5</td></tr></tbody></table></div><p class="note">裕量为实测值与门限在合格方向上的差值。负数表示未达到要求。</p><div class="plotTitle"><b>输出电压 / V</b><span class="baseline">● 基线</span><span class="pass">● 复测</span><span>时间 / ns</span></div><svg viewBox="0 0 765 237" role="img" aria-label="两轮输出电压取样对比"><path d="M64 185.9310344827587H744" stroke="#dce7e2"/><text x="52" y="189.9310344827587" text-anchor="end">0.900</text><text x="64" y="222" text-anchor="middle">10</text><path d="M64 148.21551724137927H744" stroke="#dce7e2"/><text x="52" y="152.21551724137927" text-anchor="end">0.925</text><text x="235.17241379310346" y="222" text-anchor="middle">83</text><path d="M64 110.5H744" stroke="#dce7e2"/><text x="52" y="114.5" text-anchor="end">0.950</text><text x="404" y="222" text-anchor="middle">155</text><path d="M64 72.78448275862074H744" stroke="#dce7e2"/><text x="52" y="76.78448275862074" text-anchor="end">0.975</text><text x="575.1724137931035" y="222" text-anchor="middle">228</text><path d="M64 35.06896551724131H744" stroke="#dce7e2"/><text x="52" y="39.06896551724131" text-anchor="end">1.000</text><text x="744" y="222" text-anchor="middle">300</text><polyline fill="none" stroke="#bd602c" stroke-width="2.5" points="64,185.85587402592057 68.6896551724138,185.20648767883904 75.72413793103448,169.86924485644795 87.44827586206897,129.7485929962481 99.17241379310344,90.7102517145174 110.89655172413794,62.863302455986 122.62068965517241,46.80451924794872 134.3448275862069,39.041947265705545 146.0689655172414,35.96938779016227 157.79310344827587,35.09902969997677 169.51724137931035,35.06896551724131 181.24137931034483,35.249350613653036 192.9655172413793,35.3996715273293 204.68965517241378,35.489864075534996 216.41379310344828,35.51992825827011 228.13793103448276,35.5394699770481 239.86206896551724,35.540973186184885 251.58620689655172,35.5394699770481 263.3103448275862,35.537966767911286 275.0344827586207,35.53646355877464 298.48275862068965,35.53646355877464 321.9310344827586,35.53646355877464 345.37931034482756,35.53646355877464 368.82758620689657,35.53646355877464 392.2758620689655,35.53646355877464 415.7241379310345,35.53646355877464 462.62068965517244,35.53646355877464 509.51724137931035,35.53646355877464 556.4137931034483,35.53646355877464 603.3103448275862,35.53646355877464 650.2068965517242,35.53646355877464 697.1034482758621,35.53646355877464 744,35.53646355877464"/><circle cx="64" cy="185.85587402592057" r="2.8" fill="#bd602c"><title>10 ns · 0.9 V</title></circle><circle cx="68.6896551724138" cy="185.20648767883904" r="2.8" fill="#bd602c"><title>12 ns · 0.900432 V</title></circle><circle cx="75.72413793103448" cy="169.86924485644795" r="2.8" fill="#bd602c"><title>15 ns · 0.910635 V</title></circle><circle cx="87.44827586206897" cy="129.7485929962481" r="2.8" fill="#bd602c"><title>20 ns · 0.937325 V</title></circle><circle cx="99.17241379310344" cy="90.7102517145174" r="2.8" fill="#bd602c"><title>25 ns · 0.963295 V</title></circle><circle cx="110.89655172413794" cy="62.863302455986" r="2.8" fill="#bd602c"><title>30 ns · 0.98182 V</title></circle><circle cx="122.62068965517241" cy="46.80451924794872" r="2.8" fill="#bd602c"><title>35 ns · 0.992503 V</title></circle><circle cx="134.3448275862069" cy="39.041947265705545" r="2.8" fill="#bd602c"><title>40 ns · 0.997667 V</title></circle><circle cx="146.0689655172414" cy="35.96938779016227" r="2.8" fill="#bd602c"><title>45 ns · 0.999711 V</title></circle><circle cx="157.79310344827587" cy="35.09902969997677" r="2.8" fill="#bd602c"><title>50 ns · 1.00029 V</title></circle><circle cx="169.51724137931035" cy="35.06896551724131" r="2.8" fill="#bd602c"><title>55 ns · 1.00031 V</title></circle><circle cx="181.24137931034483" cy="35.249350613653036" r="2.8" fill="#bd602c"><title>60 ns · 1.00019 V</title></circle><circle cx="192.9655172413793" cy="35.3996715273293" r="2.8" fill="#bd602c"><title>65 ns · 1.00009 V</title></circle><circle cx="204.68965517241378" cy="35.489864075534996" r="2.8" fill="#bd602c"><title>70 ns · 1.00003 V</title></circle><circle cx="216.41379310344828" cy="35.51992825827011" r="2.8" fill="#bd602c"><title>75 ns · 1.00001 V</title></circle><circle cx="228.13793103448276" cy="35.5394699770481" r="2.8" fill="#bd602c"><title>80 ns · 0.999997 V</title></circle><circle cx="239.86206896551724" cy="35.540973186184885" r="2.8" fill="#bd602c"><title>85 ns · 0.999996 V</title></circle><circle cx="251.58620689655172" cy="35.5394699770481" r="2.8" fill="#bd602c"><title>90 ns · 0.999997 V</title></circle><circle cx="263.3103448275862" cy="35.537966767911286" r="2.8" fill="#bd602c"><title>95 ns · 0.999998 V</title></circle><circle cx="275.0344827586207" cy="35.53646355877464" r="2.8" fill="#bd602c"><title>100 ns · 0.999999 V</title></circle><circle cx="298.48275862068965" cy="35.53646355877464" r="2.8" fill="#bd602c"><title>110 ns · 0.999999 V</title></circle><circle cx="321.9310344827586" cy="35.53646355877464" r="2.8" fill="#bd602c"><title>120 ns · 0.999999 V</title></circle><circle cx="345.37931034482756" cy="35.53646355877464" r="2.8" fill="#bd602c"><title>130 ns · 0.999999 V</title></circle><circle cx="368.82758620689657" cy="35.53646355877464" r="2.8" fill="#bd602c"><title>140 ns · 0.999999 V</title></circle><circle cx="392.2758620689655" cy="35.53646355877464" r="2.8" fill="#bd602c"><title>150 ns · 0.999999 V</title></circle><circle cx="415.7241379310345" cy="35.53646355877464" r="2.8" fill="#bd602c"><title>160 ns · 0.999999 V</title></circle><circle cx="462.62068965517244" cy="35.53646355877464" r="2.8" fill="#bd602c"><title>180 ns · 0.999999 V</title></circle><circle cx="509.51724137931035" cy="35.53646355877464" r="2.8" fill="#bd602c"><title>200 ns · 0.999999 V</title></circle><circle cx="556.4137931034483" cy="35.53646355877464" r="2.8" fill="#bd602c"><title>220 ns · 0.999999 V</title></circle><circle cx="603.3103448275862" cy="35.53646355877464" r="2.8" fill="#bd602c"><title>240 ns · 0.999999 V</title></circle><circle cx="650.2068965517242" cy="35.53646355877464" r="2.8" fill="#bd602c"><title>260 ns · 0.999999 V</title></circle><circle cx="697.1034482758621" cy="35.53646355877464" r="2.8" fill="#bd602c"><title>280 ns · 0.999999 V</title></circle><circle cx="744" cy="35.53646355877464" r="2.8" fill="#bd602c"><title>300 ns · 0.999999 V</title></circle><polyline fill="none" stroke="#08745d" stroke-width="2.5" points="64,185.85587402592057 68.6896551724138,185.9310344827587 75.72413793103448,174.2766540454365 87.44827586206897,142.4146331826116 99.17241379310344,108.92163040639905 110.89655172413794,81.27310475392036 122.62068965517241,61.814062478525585 134.3448275862069,49.5884625692336 146.0689655172414,42.54893418177309 157.79310344827587,38.787904921592684 169.51724137931035,36.91941596459631 181.24137931034483,36.059580338368136 192.9655172413793,35.698810145545025 204.68965517241378,35.565024532373116 216.41379310344828,35.51992825827011 228.13793103448276,35.51992825827011 239.86206896551724,35.51992825827011 251.58620689655172,35.534960349637856 263.3103448275862,35.534960349637856 275.0344827586207,35.534960349637856 298.48275862068965,35.53646355877464 321.9310344827586,35.53646355877464 345.37931034482756,35.53646355877464 368.82758620689657,35.53646355877464 392.2758620689655,35.53646355877464 415.7241379310345,35.53646355877464 462.62068965517244,35.53646355877464 509.51724137931035,35.53646355877464 556.4137931034483,35.53646355877464 603.3103448275862,35.53646355877464 650.2068965517242,35.53646355877464 697.1034482758621,35.53646355877464 744,35.53646355877464"/><circle cx="64" cy="185.85587402592057" r="2.8" fill="#08745d"><title>10 ns · 0.9 V</title></circle><circle cx="68.6896551724138" cy="185.9310344827587" r="2.8" fill="#08745d"><title>12 ns · 0.89995 V</title></circle><circle cx="75.72413793103448" cy="174.2766540454365" r="2.8" fill="#08745d"><title>15 ns · 0.907703 V</title></circle><circle cx="87.44827586206897" cy="142.4146331826116" r="2.8" fill="#08745d"><title>20 ns · 0.928899 V</title></circle><circle cx="99.17241379310344" cy="108.92163040639905" r="2.8" fill="#08745d"><title>25 ns · 0.95118 V</title></circle><circle cx="110.89655172413794" cy="81.27310475392036" r="2.8" fill="#08745d"><title>30 ns · 0.969573 V</title></circle><circle cx="122.62068965517241" cy="61.814062478525585" r="2.8" fill="#08745d"><title>35 ns · 0.982518 V</title></circle><circle cx="134.3448275862069" cy="49.5884625692336" r="2.8" fill="#08745d"><title>40 ns · 0.990651 V</title></circle><circle cx="146.0689655172414" cy="42.54893418177309" r="2.8" fill="#08745d"><title>45 ns · 0.995334 V</title></circle><circle cx="157.79310344827587" cy="38.787904921592684" r="2.8" fill="#08745d"><title>50 ns · 0.997836 V</title></circle><circle cx="169.51724137931035" cy="36.91941596459631" r="2.8" fill="#08745d"><title>55 ns · 0.999079 V</title></circle><circle cx="181.24137931034483" cy="36.059580338368136" r="2.8" fill="#08745d"><title>60 ns · 0.999651 V</title></circle><circle cx="192.9655172413793" cy="35.698810145545025" r="2.8" fill="#08745d"><title>65 ns · 0.999891 V</title></circle><circle cx="204.68965517241378" cy="35.565024532373116" r="2.8" fill="#08745d"><title>70 ns · 0.99998 V</title></circle><circle cx="216.41379310344828" cy="35.51992825827011" r="2.8" fill="#08745d"><title>75 ns · 1.00001 V</title></circle><circle cx="228.13793103448276" cy="35.51992825827011" r="2.8" fill="#08745d"><title>80 ns · 1.00001 V</title></circle><circle cx="239.86206896551724" cy="35.51992825827011" r="2.8" fill="#08745d"><title>85 ns · 1.00001 V</title></circle><circle cx="251.58620689655172" cy="35.534960349637856" r="2.8" fill="#08745d"><title>90 ns · 1 V</title></circle><circle cx="263.3103448275862" cy="35.534960349637856" r="2.8" fill="#08745d"><title>95 ns · 1 V</title></circle><circle cx="275.0344827586207" cy="35.534960349637856" r="2.8" fill="#08745d"><title>100 ns · 1 V</title></circle><circle cx="298.48275862068965" cy="35.53646355877464" r="2.8" fill="#08745d"><title>110 ns · 0.999999 V</title></circle><circle cx="321.9310344827586" cy="35.53646355877464" r="2.8" fill="#08745d"><title>120 ns · 0.999999 V</title></circle><circle cx="345.37931034482756" cy="35.53646355877464" r="2.8" fill="#08745d"><title>130 ns · 0.999999 V</title></circle><circle cx="368.82758620689657" cy="35.53646355877464" r="2.8" fill="#08745d"><title>140 ns · 0.999999 V</title></circle><circle cx="392.2758620689655" cy="35.53646355877464" r="2.8" fill="#08745d"><title>150 ns · 0.999999 V</title></circle><circle cx="415.7241379310345" cy="35.53646355877464" r="2.8" fill="#08745d"><title>160 ns · 0.999999 V</title></circle><circle cx="462.62068965517244" cy="35.53646355877464" r="2.8" fill="#08745d"><title>180 ns · 0.999999 V</title></circle><circle cx="509.51724137931035" cy="35.53646355877464" r="2.8" fill="#08745d"><title>200 ns · 0.999999 V</title></circle><circle cx="556.4137931034483" cy="35.53646355877464" r="2.8" fill="#08745d"><title>220 ns · 0.999999 V</title></circle><circle cx="603.3103448275862" cy="35.53646355877464" r="2.8" fill="#08745d"><title>240 ns · 0.999999 V</title></circle><circle cx="650.2068965517242" cy="35.53646355877464" r="2.8" fill="#08745d"><title>260 ns · 0.999999 V</title></circle><circle cx="697.1034482758621" cy="35.53646355877464" r="2.8" fill="#08745d"><title>280 ns · 0.999999 V</title></circle><circle cx="744" cy="35.53646355877464" r="2.8" fill="#08745d"><title>300 ns · 0.999999 V</title></circle></svg><small>圆点为 .meas 采样值，连线仅显示趋势。峰值与窗口误差按独立测量判定。</small><h3>原始网表与日志</h3><details><summary>基线　8 pF　·　日志 3</summary><pre>ChipSkills | sandboxed run
+.temp 27
+.options reltol=1e-6 vntol=1e-9 abstol=1e-14
+.model Tn NMOS (LEVEL=1 VTO=0.45 KP=200u LAMBDA=0.04)
+.model Tp PMOS (LEVEL=1 VTO=-0.45 KP=100u LAMBDA=0.04)
+VDD rail 0 1.8
+Iref rail bias 12u
+M8 bias bias 0 0 Tn W=10u L=1u
+M5 tail bias 0 0 Tn W=10u L=1u
+M1 vd vm tail 0 Tn W=16u L=1u
+M2 vx vp tail 0 Tn W=16u L=1u
+M3 vd vd rail rail Tp W=20u L=1u
+M4 vx vd rail rail Tp W=20u L=1u
+M6 out vx rail rail Tp W=320u L=1u
+M7 out bias 0 0 Tn W=80u L=1u
+CC vx out 2p
+CL out 0 8p
+VIN vp 0 DC 0.9 AC 1
+Ebuf sense 0 out 0 1
+Rfb sense vm 1Meg
+Cfb vm 0 10k
+.ac dec 200 1 1G
+.meas ac vlow FIND v(out) AT=1
+.meas ac gain_db FIND vdb(out) AT=1
+.meas ac cross_hz WHEN vdb(out)=0 FALL=1
+.meas ac phase_rad FIND vp(out) WHEN vdb(out)=0 FALL=1
+.end
+
+Warning: can&#39;t find the initialization file spinit.
+
+Note: No compatibility mode selected!
+
+
+Circuit: chipskills | sandboxed run
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  1.00000e+00
+No. of Data Rows : 1801
+
+  Measurements for AC Analysis
+
+vlow                =  1.44748e+05
+gain_db             =  1.03213e+02
+cross_hz            =   1.51174e+07
+phase_rad           =  -1.93511e+00
+
+
+Total analysis time (seconds) = 0.0838
+
+Total elapsed time (seconds) = 0.163 
+
+Total DRAM available =  256.000 MB.
+DRAM currently available =  128.000 MB.
+Maximum ngspice program size = 0 bytes.
+Current ngspice program size = 0 bytes.
+fopen(&quot;/proc/%d/statm&quot;): No such file or directory
+
+Shared ngspice pages = 0 bytes.
+Text (code) pages = 0 bytes.
+Stack = 0 bytes.
+Library pages = 0 bytes.
+</pre></details><details><summary>基线　8 pF　·　日志 4</summary><pre>ChipSkills | sandboxed run
+.temp 27
+.options reltol=1e-6 vntol=1e-9 abstol=1e-14
+.model Tn NMOS (LEVEL=1 VTO=0.45 KP=200u LAMBDA=0.04)
+.model Tp PMOS (LEVEL=1 VTO=-0.45 KP=100u LAMBDA=0.04)
+VDD rail 0 1.8
+Iref rail bias 12u
+M8 bias bias 0 0 Tn W=10u L=1u
+M5 tail bias 0 0 Tn W=10u L=1u
+M1 vd out tail 0 Tn W=16u L=1u
+M2 vx vp tail 0 Tn W=16u L=1u
+M3 vd vd rail rail Tp W=20u L=1u
+M4 vx vd rail rail Tp W=20u L=1u
+M6 out vx rail rail Tp W=320u L=1u
+M7 out bias 0 0 Tn W=80u L=1u
+CC vx out 2p
+CL out 0 8p
+VIN vp 0 PWL(0 0.9 10n 0.9 11n 1 310n 1)
+.tran 0.1n 310n 0 0.1n
+.meas tran peak_v MAX v(out) FROM=10n TO=300n
+.meas tran late_hi_v MAX v(out) FROM=200n TO=300n
+.meas tran late_lo_v MIN v(out) FROM=200n TO=300n
+.meas tran idle_v FIND v(out) AT=5n
+.meas tran idle_a FIND i(VDD) AT=5n
+.meas tran out_10ns FIND v(out) AT=10n
+.meas tran out_12ns FIND v(out) AT=12n
+.meas tran out_15ns FIND v(out) AT=15n
+.meas tran out_20ns FIND v(out) AT=20n
+.meas tran out_25ns FIND v(out) AT=25n
+.meas tran out_30ns FIND v(out) AT=30n
+.meas tran out_35ns FIND v(out) AT=35n
+.meas tran out_40ns FIND v(out) AT=40n
+.meas tran out_45ns FIND v(out) AT=45n
+.meas tran out_50ns FIND v(out) AT=50n
+.meas tran out_55ns FIND v(out) AT=55n
+.meas tran out_60ns FIND v(out) AT=60n
+.meas tran out_65ns FIND v(out) AT=65n
+.meas tran out_70ns FIND v(out) AT=70n
+.meas tran out_75ns FIND v(out) AT=75n
+.meas tran out_80ns FIND v(out) AT=80n
+.meas tran out_85ns FIND v(out) AT=85n
+.meas tran out_90ns FIND v(out) AT=90n
+.meas tran out_95ns FIND v(out) AT=95n
+.meas tran out_100ns FIND v(out) AT=100n
+.meas tran out_110ns FIND v(out) AT=110n
+.meas tran out_120ns FIND v(out) AT=120n
+.meas tran out_130ns FIND v(out) AT=130n
+.meas tran out_140ns FIND v(out) AT=140n
+.meas tran out_150ns FIND v(out) AT=150n
+.meas tran out_160ns FIND v(out) AT=160n
+.meas tran out_180ns FIND v(out) AT=180n
+.meas tran out_200ns FIND v(out) AT=200n
+.meas tran out_220ns FIND v(out) AT=220n
+.meas tran out_240ns FIND v(out) AT=240n
+.meas tran out_260ns FIND v(out) AT=260n
+.meas tran out_280ns FIND v(out) AT=280n
+.meas tran out_300ns FIND v(out) AT=300n
+.end
+
+Warning: can&#39;t find the initialization file spinit.
+
+Note: No compatibility mode selected!
+
+
+Circuit: chipskills | sandboxed run
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+rail                                       1.8
+bias                                  0.558341
+tail                                  0.390015
+vd                                      1.2736
+out                                        0.9
+vx                                     1.27339
+vp                                         0.9
+vin#branch                                   0
+vdd#branch                        -0.000121204
+
+ Reference value :  0.00000e+00
+No. of Data Rows : 3114
+
+  Measurements for Transient Analysis
+
+peak_v              =  1.00033e+00 at=  5.25500e-08
+late_hi_v           =  9.99999e-01 at=  2.00050e-07
+late_lo_v           =  9.99999e-01 at=  2.12450e-07
+idle_v              =  9.00000e-01
+idle_a              =  -1.21204e-04
+out_10ns            =  9.00000e-01
+out_12ns            =  9.00432e-01
+out_15ns            =  9.10635e-01
+out_20ns            =  9.37325e-01
+out_25ns            =  9.63295e-01
+out_30ns            =  9.81820e-01
+out_35ns            =  9.92503e-01
+out_40ns            =  9.97667e-01
+out_45ns            =  9.99711e-01
+out_50ns            =  1.00029e+00
+out_55ns            =  1.00031e+00
+out_60ns            =  1.00019e+00
+out_65ns            =  1.00009e+00
+out_70ns            =  1.00003e+00
+out_75ns            =  1.00001e+00
+out_80ns            =  9.99997e-01
+out_85ns            =  9.99996e-01
+out_90ns            =  9.99997e-01
+out_95ns            =  9.99998e-01
+out_100ns           =  9.99999e-01
+out_110ns           =  9.99999e-01
+out_120ns           =  9.99999e-01
+out_130ns           =  9.99999e-01
+out_140ns           =  9.99999e-01
+out_150ns           =  9.99999e-01
+out_160ns           =  9.99999e-01
+out_180ns           =  9.99999e-01
+out_200ns           =  9.99999e-01
+out_220ns           =  9.99999e-01
+out_240ns           =  9.99999e-01
+out_260ns           =  9.99999e-01
+out_280ns           =  9.99999e-01
+out_300ns           =  9.99999e-01
+
+
+Total analysis time (seconds) = 0.1426
+
+Total elapsed time (seconds) = 0.186 
+
+Total DRAM available =  256.000 MB.
+DRAM currently available =  128.000 MB.
+Maximum ngspice program size = 0 bytes.
+Current ngspice program size = 0 bytes.
+fopen(&quot;/proc/%d/statm&quot;): No such file or directory
+
+Shared ngspice pages = 0 bytes.
+Text (code) pages = 0 bytes.
+Stack = 0 bytes.
+Library pages = 0 bytes.
+</pre></details><details><summary>复测　8 pF　·　日志 9</summary><pre>ChipSkills | sandboxed run
+.temp 27
+.options reltol=1e-6 vntol=1e-9 abstol=1e-14
+.model Tn NMOS (LEVEL=1 VTO=0.45 KP=200u LAMBDA=0.04)
+.model Tp PMOS (LEVEL=1 VTO=-0.45 KP=100u LAMBDA=0.04)
+VDD rail 0 1.8
+Iref rail bias 12u
+M8 bias bias 0 0 Tn W=10u L=1u
+M5 tail bias 0 0 Tn W=10u L=1u
+M1 vd vm tail 0 Tn W=16u L=1u
+M2 vx vp tail 0 Tn W=16u L=1u
+M3 vd vd rail rail Tp W=20u L=1u
+M4 vx vd rail rail Tp W=20u L=1u
+M6 out vx rail rail Tp W=320u L=1u
+M7 out bias 0 0 Tn W=80u L=1u
+CC vx out 2.5p
+CL out 0 8p
+VIN vp 0 DC 0.9 AC 1
+Ebuf sense 0 out 0 1
+Rfb sense vm 1Meg
+Cfb vm 0 10k
+.ac dec 200 1 1G
+.meas ac vlow FIND v(out) AT=1
+.meas ac gain_db FIND vdb(out) AT=1
+.meas ac cross_hz WHEN vdb(out)=0 FALL=1
+.meas ac phase_rad FIND vp(out) WHEN vdb(out)=0 FALL=1
+.end
+
+Warning: can&#39;t find the initialization file spinit.
+
+Note: No compatibility mode selected!
+
+
+Circuit: chipskills | sandboxed run
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  1.00000e+00
+No. of Data Rows : 1801
+
+  Measurements for AC Analysis
+
+vlow                =  1.44741e+05
+gain_db             =  1.03212e+02
+cross_hz            =   1.22687e+07
+phase_rad           =  -1.88388e+00
+
+
+Total analysis time (seconds) = 0.0654
+
+Total elapsed time (seconds) = 0.108 
+
+Total DRAM available =  256.000 MB.
+DRAM currently available =  128.000 MB.
+Maximum ngspice program size = 0 bytes.
+Current ngspice program size = 0 bytes.
+fopen(&quot;/proc/%d/statm&quot;): No such file or directory
+
+Shared ngspice pages = 0 bytes.
+Text (code) pages = 0 bytes.
+Stack = 0 bytes.
+Library pages = 0 bytes.
+</pre></details><details><summary>复测　8 pF　·　日志 10</summary><pre>ChipSkills | sandboxed run
+.temp 27
+.options reltol=1e-6 vntol=1e-9 abstol=1e-14
+.model Tn NMOS (LEVEL=1 VTO=0.45 KP=200u LAMBDA=0.04)
+.model Tp PMOS (LEVEL=1 VTO=-0.45 KP=100u LAMBDA=0.04)
+VDD rail 0 1.8
+Iref rail bias 12u
+M8 bias bias 0 0 Tn W=10u L=1u
+M5 tail bias 0 0 Tn W=10u L=1u
+M1 vd out tail 0 Tn W=16u L=1u
+M2 vx vp tail 0 Tn W=16u L=1u
+M3 vd vd rail rail Tp W=20u L=1u
+M4 vx vd rail rail Tp W=20u L=1u
+M6 out vx rail rail Tp W=320u L=1u
+M7 out bias 0 0 Tn W=80u L=1u
+CC vx out 2.5p
+CL out 0 8p
+VIN vp 0 PWL(0 0.9 10n 0.9 11n 1 310n 1)
+.tran 0.1n 310n 0 0.1n
+.meas tran peak_v MAX v(out) FROM=10n TO=300n
+.meas tran late_hi_v MAX v(out) FROM=200n TO=300n
+.meas tran late_lo_v MIN v(out) FROM=200n TO=300n
+.meas tran idle_v FIND v(out) AT=5n
+.meas tran idle_a FIND i(VDD) AT=5n
+.meas tran out_10ns FIND v(out) AT=10n
+.meas tran out_12ns FIND v(out) AT=12n
+.meas tran out_15ns FIND v(out) AT=15n
+.meas tran out_20ns FIND v(out) AT=20n
+.meas tran out_25ns FIND v(out) AT=25n
+.meas tran out_30ns FIND v(out) AT=30n
+.meas tran out_35ns FIND v(out) AT=35n
+.meas tran out_40ns FIND v(out) AT=40n
+.meas tran out_45ns FIND v(out) AT=45n
+.meas tran out_50ns FIND v(out) AT=50n
+.meas tran out_55ns FIND v(out) AT=55n
+.meas tran out_60ns FIND v(out) AT=60n
+.meas tran out_65ns FIND v(out) AT=65n
+.meas tran out_70ns FIND v(out) AT=70n
+.meas tran out_75ns FIND v(out) AT=75n
+.meas tran out_80ns FIND v(out) AT=80n
+.meas tran out_85ns FIND v(out) AT=85n
+.meas tran out_90ns FIND v(out) AT=90n
+.meas tran out_95ns FIND v(out) AT=95n
+.meas tran out_100ns FIND v(out) AT=100n
+.meas tran out_110ns FIND v(out) AT=110n
+.meas tran out_120ns FIND v(out) AT=120n
+.meas tran out_130ns FIND v(out) AT=130n
+.meas tran out_140ns FIND v(out) AT=140n
+.meas tran out_150ns FIND v(out) AT=150n
+.meas tran out_160ns FIND v(out) AT=160n
+.meas tran out_180ns FIND v(out) AT=180n
+.meas tran out_200ns FIND v(out) AT=200n
+.meas tran out_220ns FIND v(out) AT=220n
+.meas tran out_240ns FIND v(out) AT=240n
+.meas tran out_260ns FIND v(out) AT=260n
+.meas tran out_280ns FIND v(out) AT=280n
+.meas tran out_300ns FIND v(out) AT=300n
+.end
+
+Warning: can&#39;t find the initialization file spinit.
+
+Note: No compatibility mode selected!
+
+
+Circuit: chipskills | sandboxed run
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+rail                                       1.8
+bias                                  0.558341
+tail                                  0.390015
+vd                                      1.2736
+out                                        0.9
+vx                                     1.27339
+vp                                         0.9
+vin#branch                                   0
+vdd#branch                        -0.000121204
+
+ Reference value :  0.00000e+00 Reference value :  2.19550e-07
+No. of Data Rows : 3114
+
+  Measurements for Transient Analysis
+
+peak_v              =  1.00001e+00 at=  7.92500e-08
+late_hi_v           =  9.99999e-01 at=  2.00050e-07
+late_lo_v           =  9.99999e-01 at=  2.99950e-07
+idle_v              =  9.00000e-01
+idle_a              =  -1.21204e-04
+out_10ns            =  9.00000e-01
+out_12ns            =  8.99950e-01
+out_15ns            =  9.07703e-01
+out_20ns            =  9.28899e-01
+out_25ns            =  9.51180e-01
+out_30ns            =  9.69573e-01
+out_35ns            =  9.82518e-01
+out_40ns            =  9.90651e-01
+out_45ns            =  9.95334e-01
+out_50ns            =  9.97836e-01
+out_55ns            =  9.99079e-01
+out_60ns            =  9.99651e-01
+out_65ns            =  9.99891e-01
+out_70ns            =  9.99980e-01
+out_75ns            =  1.00001e+00
+out_80ns            =  1.00001e+00
+out_85ns            =  1.00001e+00
+out_90ns            =  1.00000e+00
+out_95ns            =  1.00000e+00
+out_100ns           =  1.00000e+00
+out_110ns           =  9.99999e-01
+out_120ns           =  9.99999e-01
+out_130ns           =  9.99999e-01
+out_140ns           =  9.99999e-01
+out_150ns           =  9.99999e-01
+out_160ns           =  9.99999e-01
+out_180ns           =  9.99999e-01
+out_200ns           =  9.99999e-01
+out_220ns           =  9.99999e-01
+out_240ns           =  9.99999e-01
+out_260ns           =  9.99999e-01
+out_280ns           =  9.99999e-01
+out_300ns           =  9.99999e-01
+
+
+Total analysis time (seconds) = 0.3037
+
+Total elapsed time (seconds) = 0.348 
+
+Total DRAM available =  256.000 MB.
+DRAM currently available =  128.000 MB.
+Maximum ngspice program size = 0 bytes.
+Current ngspice program size = 0 bytes.
+fopen(&quot;/proc/%d/statm&quot;): No such file or directory
+
+Shared ngspice pages = 0 bytes.
+Text (code) pages = 0 bytes.
+Stack = 0 bytes.
+Library pages = 0 bytes.
+</pre></details></section><section ><div class="line"><h2>16 pF　逐项验收</h2><span>未过 → 通过</span></div><div class="compareScroll"><table><thead><tr><th>验收指标</th><th>门限</th><th>基线</th><th>复测</th><th>复测裕量</th></tr></thead><tbody><tr><td>低频增益 · dB</td><td>≥ 50</td><td class="">103.213</td><td class="pass">103.212</td><td>+53.212</td></tr><tr><td>交越频率 · MHz</td><td>≥ 5</td><td class="">13.8343</td><td class="pass">11.488</td><td>+6.488</td></tr><tr><td>相位裕度 · °</td><td>≥ 60</td><td class="miss">57.4902</td><td class="pass">61.5759</td><td>+1.57593</td></tr><tr><td>正超调 · %</td><td>≤ 6</td><td class="">5.24</td><td class="pass">3.08</td><td>+2.92</td></tr><tr><td>窗口误差 · %</td><td>≤ 0.1</td><td class="">0.001</td><td class="pass">0.001</td><td>+0.099</td></tr><tr><td>静态功耗 · µW</td><td>≤ 400</td><td class="">218.167</td><td class="pass">218.167</td><td>+181.833</td></tr><tr><td>偏置误差 · mV</td><td>≤ 5</td><td class="">0</td><td class="pass">0</td><td>+5</td></tr></tbody></table></div><p class="note">裕量为实测值与门限在合格方向上的差值。负数表示未达到要求。</p><div class="plotTitle"><b>输出电压 / V</b><span class="baseline">● 基线</span><span class="pass">● 复测</span><span>时间 / ns</span></div><svg viewBox="0 0 765 237" role="img" aria-label="两轮输出电压取样对比"><path d="M64 185.9310344827587H744" stroke="#dce7e2"/><text x="52" y="189.9310344827587" text-anchor="end">0.900</text><text x="64" y="222" text-anchor="middle">10</text><path d="M64 148.21551724137942H744" stroke="#dce7e2"/><text x="52" y="152.21551724137942" text-anchor="end">0.926</text><text x="235.17241379310346" y="222" text-anchor="middle">83</text><path d="M64 110.5H744" stroke="#dce7e2"/><text x="52" y="114.5" text-anchor="end">0.953</text><text x="404" y="222" text-anchor="middle">155</text><path d="M64 72.78448275862074H744" stroke="#dce7e2"/><text x="52" y="76.78448275862074" text-anchor="end">0.979</text><text x="575.1724137931035" y="222" text-anchor="middle">228</text><path d="M64 35.06896551724145H744" stroke="#dce7e2"/><text x="52" y="39.06896551724145" text-anchor="end">1.005</text><text x="744" y="222" text-anchor="middle">300</text><polyline fill="none" stroke="#bd602c" stroke-width="2.5" points="64,185.82635181178466 68.6896551724138,185.5538900654138 75.72413793103448,176.53540626054004 87.44827586206897,146.38106098324866 99.17241379310344,109.39796393638989 110.89655172413794,76.63658994908714 122.62068965517241,53.7928235296819 134.3448275862069,40.977083385913915 146.0689655172414,35.69992956146862 157.79310344827587,35.06896551724145 169.51724137931035,36.732416179294916 181.24137931034483,39.05551106940385 192.9655172413793,41.09180412122777 204.68965517241378,42.43690474278486 216.41379310344828,43.08507689730911 228.13793103448276,43.21987376130315 239.86206896551724,43.070736805394745 251.58620689655172,42.82408722446968 263.3103448275862,42.59894778141597 275.0344827586207,42.44550879793334 298.48275862068965,42.339392117768 321.9310344827586,42.38241239351072 345.37931034482756,42.42543266925344 368.82758620689657,42.43547073359338 392.2758620689655,42.43116870601915 415.7241379310345,42.426866678444924 462.62068965517244,42.42543266925344 509.51724137931035,42.426866678444924 556.4137931034483,42.426866678444924 603.3103448275862,42.426866678444924 650.2068965517242,42.426866678444924 697.1034482758621,42.426866678444924 744,42.426866678444924"/><circle cx="64" cy="185.82635181178466" r="2.8" fill="#bd602c"><title>10 ns · 0.9 V</title></circle><circle cx="68.6896551724138" cy="185.5538900654138" r="2.8" fill="#bd602c"><title>12 ns · 0.90019 V</title></circle><circle cx="75.72413793103448" cy="176.53540626054004" r="2.8" fill="#bd602c"><title>15 ns · 0.906479 V</title></circle><circle cx="87.44827586206897" cy="146.38106098324866" r="2.8" fill="#bd602c"><title>20 ns · 0.927507 V</title></circle><circle cx="99.17241379310344" cy="109.39796393638989" r="2.8" fill="#bd602c"><title>25 ns · 0.953297 V</title></circle><circle cx="110.89655172413794" cy="76.63658994908714" r="2.8" fill="#bd602c"><title>30 ns · 0.976143 V</title></circle><circle cx="122.62068965517241" cy="53.7928235296819" r="2.8" fill="#bd602c"><title>35 ns · 0.992073 V</title></circle><circle cx="134.3448275862069" cy="40.977083385913915" r="2.8" fill="#bd602c"><title>40 ns · 1.00101 V</title></circle><circle cx="146.0689655172414" cy="35.69992956146862" r="2.8" fill="#bd602c"><title>45 ns · 1.00469 V</title></circle><circle cx="157.79310344827587" cy="35.06896551724145" r="2.8" fill="#bd602c"><title>50 ns · 1.00513 V</title></circle><circle cx="169.51724137931035" cy="36.732416179294916" r="2.8" fill="#bd602c"><title>55 ns · 1.00397 V</title></circle><circle cx="181.24137931034483" cy="39.05551106940385" r="2.8" fill="#bd602c"><title>60 ns · 1.00235 V</title></circle><circle cx="192.9655172413793" cy="41.09180412122777" r="2.8" fill="#bd602c"><title>65 ns · 1.00093 V</title></circle><circle cx="204.68965517241378" cy="42.43690474278486" r="2.8" fill="#bd602c"><title>70 ns · 0.999992 V</title></circle><circle cx="216.41379310344828" cy="43.08507689730911" r="2.8" fill="#bd602c"><title>75 ns · 0.99954 V</title></circle><circle cx="228.13793103448276" cy="43.21987376130315" r="2.8" fill="#bd602c"><title>80 ns · 0.999446 V</title></circle><circle cx="239.86206896551724" cy="43.070736805394745" r="2.8" fill="#bd602c"><title>85 ns · 0.99955 V</title></circle><circle cx="251.58620689655172" cy="42.82408722446968" r="2.8" fill="#bd602c"><title>90 ns · 0.999722 V</title></circle><circle cx="263.3103448275862" cy="42.59894778141597" r="2.8" fill="#bd602c"><title>95 ns · 0.999879 V</title></circle><circle cx="275.0344827586207" cy="42.44550879793334" r="2.8" fill="#bd602c"><title>100 ns · 0.999986 V</title></circle><circle cx="298.48275862068965" cy="42.339392117768" r="2.8" fill="#bd602c"><title>110 ns · 1.00006 V</title></circle><circle cx="321.9310344827586" cy="42.38241239351072" r="2.8" fill="#bd602c"><title>120 ns · 1.00003 V</title></circle><circle cx="345.37931034482756" cy="42.42543266925344" r="2.8" fill="#bd602c"><title>130 ns · 1 V</title></circle><circle cx="368.82758620689657" cy="42.43547073359338" r="2.8" fill="#bd602c"><title>140 ns · 0.999993 V</title></circle><circle cx="392.2758620689655" cy="42.43116870601915" r="2.8" fill="#bd602c"><title>150 ns · 0.999996 V</title></circle><circle cx="415.7241379310345" cy="42.426866678444924" r="2.8" fill="#bd602c"><title>160 ns · 0.999999 V</title></circle><circle cx="462.62068965517244" cy="42.42543266925344" r="2.8" fill="#bd602c"><title>180 ns · 1 V</title></circle><circle cx="509.51724137931035" cy="42.426866678444924" r="2.8" fill="#bd602c"><title>200 ns · 0.999999 V</title></circle><circle cx="556.4137931034483" cy="42.426866678444924" r="2.8" fill="#bd602c"><title>220 ns · 0.999999 V</title></circle><circle cx="603.3103448275862" cy="42.426866678444924" r="2.8" fill="#bd602c"><title>240 ns · 0.999999 V</title></circle><circle cx="650.2068965517242" cy="42.426866678444924" r="2.8" fill="#bd602c"><title>260 ns · 0.999999 V</title></circle><circle cx="697.1034482758621" cy="42.426866678444924" r="2.8" fill="#bd602c"><title>280 ns · 0.999999 V</title></circle><circle cx="744" cy="42.426866678444924" r="2.8" fill="#bd602c"><title>300 ns · 0.999999 V</title></circle><polyline fill="none" stroke="#08745d" stroke-width="2.5" points="64,185.82635181178466 68.6896551724138,185.9310344827587 75.72413793103448,179.2256075036539 87.44827586206897,155.78242524223302 99.17241379310344,125.7514047554041 110.89655172413794,96.36282038633374 122.62068965517241,72.43781103659377 134.3448275862069,55.6426953866206 146.0689655172414,45.38379363116391 157.79310344827587,40.11667787105884 169.51724137931035,38.18076546263441 181.24137931034483,38.18076546263441 192.9655172413793,39.0985313451466 204.68965517241378,40.26007879020136 216.41379310344828,41.29256540802734 228.13793103448276,42.03825018756862 239.86206896551724,42.478491009336125 251.58620689655172,42.67925229613567 263.3103448275862,42.72227257187842 275.0344827586207,42.677818286944245 298.48275862068965,42.5272473218447 321.9310344827586,42.43260271521061 345.37931034482756,42.411092577339105 368.82758620689657,42.411092577339105 392.2758620689655,42.42543266925344 415.7241379310345,42.426866678444924 462.62068965517244,42.426866678444924 509.51724137931035,42.426866678444924 556.4137931034483,42.426866678444924 603.3103448275862,42.426866678444924 650.2068965517242,42.426866678444924 697.1034482758621,42.426866678444924 744,42.426866678444924"/><circle cx="64" cy="185.82635181178466" r="2.8" fill="#08745d"><title>10 ns · 0.9 V</title></circle><circle cx="68.6896551724138" cy="185.9310344827587" r="2.8" fill="#08745d"><title>12 ns · 0.899927 V</title></circle><circle cx="75.72413793103448" cy="179.2256075036539" r="2.8" fill="#08745d"><title>15 ns · 0.904603 V</title></circle><circle cx="87.44827586206897" cy="155.78242524223302" r="2.8" fill="#08745d"><title>20 ns · 0.920951 V</title></circle><circle cx="99.17241379310344" cy="125.7514047554041" r="2.8" fill="#08745d"><title>25 ns · 0.941893 V</title></circle><circle cx="110.89655172413794" cy="96.36282038633374" r="2.8" fill="#08745d"><title>30 ns · 0.962387 V</title></circle><circle cx="122.62068965517241" cy="72.43781103659377" r="2.8" fill="#08745d"><title>35 ns · 0.979071 V</title></circle><circle cx="134.3448275862069" cy="55.6426953866206" r="2.8" fill="#08745d"><title>40 ns · 0.990783 V</title></circle><circle cx="146.0689655172414" cy="45.38379363116391" r="2.8" fill="#08745d"><title>45 ns · 0.997937 V</title></circle><circle cx="157.79310344827587" cy="40.11667787105884" r="2.8" fill="#08745d"><title>50 ns · 1.00161 V</title></circle><circle cx="169.51724137931035" cy="38.18076546263441" r="2.8" fill="#08745d"><title>55 ns · 1.00296 V</title></circle><circle cx="181.24137931034483" cy="38.18076546263441" r="2.8" fill="#08745d"><title>60 ns · 1.00296 V</title></circle><circle cx="192.9655172413793" cy="39.0985313451466" r="2.8" fill="#08745d"><title>65 ns · 1.00232 V</title></circle><circle cx="204.68965517241378" cy="40.26007879020136" r="2.8" fill="#08745d"><title>70 ns · 1.00151 V</title></circle><circle cx="216.41379310344828" cy="41.29256540802734" r="2.8" fill="#08745d"><title>75 ns · 1.00079 V</title></circle><circle cx="228.13793103448276" cy="42.03825018756862" r="2.8" fill="#08745d"><title>80 ns · 1.00027 V</title></circle><circle cx="239.86206896551724" cy="42.478491009336125" r="2.8" fill="#08745d"><title>85 ns · 0.999963 V</title></circle><circle cx="251.58620689655172" cy="42.67925229613567" r="2.8" fill="#08745d"><title>90 ns · 0.999823 V</title></circle><circle cx="263.3103448275862" cy="42.72227257187842" r="2.8" fill="#08745d"><title>95 ns · 0.999793 V</title></circle><circle cx="275.0344827586207" cy="42.677818286944245" r="2.8" fill="#08745d"><title>100 ns · 0.999824 V</title></circle><circle cx="298.48275862068965" cy="42.5272473218447" r="2.8" fill="#08745d"><title>110 ns · 0.999929 V</title></circle><circle cx="321.9310344827586" cy="42.43260271521061" r="2.8" fill="#08745d"><title>120 ns · 0.999995 V</title></circle><circle cx="345.37931034482756" cy="42.411092577339105" r="2.8" fill="#08745d"><title>130 ns · 1.00001 V</title></circle><circle cx="368.82758620689657" cy="42.411092577339105" r="2.8" fill="#08745d"><title>140 ns · 1.00001 V</title></circle><circle cx="392.2758620689655" cy="42.42543266925344" r="2.8" fill="#08745d"><title>150 ns · 1 V</title></circle><circle cx="415.7241379310345" cy="42.426866678444924" r="2.8" fill="#08745d"><title>160 ns · 0.999999 V</title></circle><circle cx="462.62068965517244" cy="42.426866678444924" r="2.8" fill="#08745d"><title>180 ns · 0.999999 V</title></circle><circle cx="509.51724137931035" cy="42.426866678444924" r="2.8" fill="#08745d"><title>200 ns · 0.999999 V</title></circle><circle cx="556.4137931034483" cy="42.426866678444924" r="2.8" fill="#08745d"><title>220 ns · 0.999999 V</title></circle><circle cx="603.3103448275862" cy="42.426866678444924" r="2.8" fill="#08745d"><title>240 ns · 0.999999 V</title></circle><circle cx="650.2068965517242" cy="42.426866678444924" r="2.8" fill="#08745d"><title>260 ns · 0.999999 V</title></circle><circle cx="697.1034482758621" cy="42.426866678444924" r="2.8" fill="#08745d"><title>280 ns · 0.999999 V</title></circle><circle cx="744" cy="42.426866678444924" r="2.8" fill="#08745d"><title>300 ns · 0.999999 V</title></circle></svg><small>圆点为 .meas 采样值，连线仅显示趋势。峰值与窗口误差按独立测量判定。</small><h3>原始网表与日志</h3><details><summary>基线　16 pF　·　日志 5</summary><pre>ChipSkills | sandboxed run
+.temp 27
+.options reltol=1e-6 vntol=1e-9 abstol=1e-14
+.model Tn NMOS (LEVEL=1 VTO=0.45 KP=200u LAMBDA=0.04)
+.model Tp PMOS (LEVEL=1 VTO=-0.45 KP=100u LAMBDA=0.04)
+VDD rail 0 1.8
+Iref rail bias 12u
+M8 bias bias 0 0 Tn W=10u L=1u
+M5 tail bias 0 0 Tn W=10u L=1u
+M1 vd vm tail 0 Tn W=16u L=1u
+M2 vx vp tail 0 Tn W=16u L=1u
+M3 vd vd rail rail Tp W=20u L=1u
+M4 vx vd rail rail Tp W=20u L=1u
+M6 out vx rail rail Tp W=320u L=1u
+M7 out bias 0 0 Tn W=80u L=1u
+CC vx out 2p
+CL out 0 16p
+VIN vp 0 DC 0.9 AC 1
+Ebuf sense 0 out 0 1
+Rfb sense vm 1Meg
+Cfb vm 0 10k
+.ac dec 200 1 1G
+.meas ac vlow FIND v(out) AT=1
+.meas ac gain_db FIND vdb(out) AT=1
+.meas ac cross_hz WHEN vdb(out)=0 FALL=1
+.meas ac phase_rad FIND vp(out) WHEN vdb(out)=0 FALL=1
+.end
+
+Warning: can&#39;t find the initialization file spinit.
+
+Note: No compatibility mode selected!
+
+
+Circuit: chipskills | sandboxed run
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  1.00000e+00
+No. of Data Rows : 1801
+
+  Measurements for AC Analysis
+
+vlow                =  1.44748e+05
+gain_db             =  1.03213e+02
+cross_hz            =   1.38343e+07
+phase_rad           =  -2.13820e+00
+
+
+Total analysis time (seconds) = 0.0566
+
+Total elapsed time (seconds) = 0.091 
+
+Total DRAM available =  256.000 MB.
+DRAM currently available =  128.000 MB.
+Maximum ngspice program size = 0 bytes.
+Current ngspice program size = 0 bytes.
+fopen(&quot;/proc/%d/statm&quot;): No such file or directory
+
+Shared ngspice pages = 0 bytes.
+Text (code) pages = 0 bytes.
+Stack = 0 bytes.
+Library pages = 0 bytes.
+</pre></details><details><summary>基线　16 pF　·　日志 6</summary><pre>ChipSkills | sandboxed run
+.temp 27
+.options reltol=1e-6 vntol=1e-9 abstol=1e-14
+.model Tn NMOS (LEVEL=1 VTO=0.45 KP=200u LAMBDA=0.04)
+.model Tp PMOS (LEVEL=1 VTO=-0.45 KP=100u LAMBDA=0.04)
+VDD rail 0 1.8
+Iref rail bias 12u
+M8 bias bias 0 0 Tn W=10u L=1u
+M5 tail bias 0 0 Tn W=10u L=1u
+M1 vd out tail 0 Tn W=16u L=1u
+M2 vx vp tail 0 Tn W=16u L=1u
+M3 vd vd rail rail Tp W=20u L=1u
+M4 vx vd rail rail Tp W=20u L=1u
+M6 out vx rail rail Tp W=320u L=1u
+M7 out bias 0 0 Tn W=80u L=1u
+CC vx out 2p
+CL out 0 16p
+VIN vp 0 PWL(0 0.9 10n 0.9 11n 1 310n 1)
+.tran 0.1n 310n 0 0.1n
+.meas tran peak_v MAX v(out) FROM=10n TO=300n
+.meas tran late_hi_v MAX v(out) FROM=200n TO=300n
+.meas tran late_lo_v MIN v(out) FROM=200n TO=300n
+.meas tran idle_v FIND v(out) AT=5n
+.meas tran idle_a FIND i(VDD) AT=5n
+.meas tran out_10ns FIND v(out) AT=10n
+.meas tran out_12ns FIND v(out) AT=12n
+.meas tran out_15ns FIND v(out) AT=15n
+.meas tran out_20ns FIND v(out) AT=20n
+.meas tran out_25ns FIND v(out) AT=25n
+.meas tran out_30ns FIND v(out) AT=30n
+.meas tran out_35ns FIND v(out) AT=35n
+.meas tran out_40ns FIND v(out) AT=40n
+.meas tran out_45ns FIND v(out) AT=45n
+.meas tran out_50ns FIND v(out) AT=50n
+.meas tran out_55ns FIND v(out) AT=55n
+.meas tran out_60ns FIND v(out) AT=60n
+.meas tran out_65ns FIND v(out) AT=65n
+.meas tran out_70ns FIND v(out) AT=70n
+.meas tran out_75ns FIND v(out) AT=75n
+.meas tran out_80ns FIND v(out) AT=80n
+.meas tran out_85ns FIND v(out) AT=85n
+.meas tran out_90ns FIND v(out) AT=90n
+.meas tran out_95ns FIND v(out) AT=95n
+.meas tran out_100ns FIND v(out) AT=100n
+.meas tran out_110ns FIND v(out) AT=110n
+.meas tran out_120ns FIND v(out) AT=120n
+.meas tran out_130ns FIND v(out) AT=130n
+.meas tran out_140ns FIND v(out) AT=140n
+.meas tran out_150ns FIND v(out) AT=150n
+.meas tran out_160ns FIND v(out) AT=160n
+.meas tran out_180ns FIND v(out) AT=180n
+.meas tran out_200ns FIND v(out) AT=200n
+.meas tran out_220ns FIND v(out) AT=220n
+.meas tran out_240ns FIND v(out) AT=240n
+.meas tran out_260ns FIND v(out) AT=260n
+.meas tran out_280ns FIND v(out) AT=280n
+.meas tran out_300ns FIND v(out) AT=300n
+.end
+
+Warning: can&#39;t find the initialization file spinit.
+
+Note: No compatibility mode selected!
+
+
+Circuit: chipskills | sandboxed run
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+rail                                       1.8
+bias                                  0.558341
+tail                                  0.390015
+vd                                      1.2736
+out                                        0.9
+vx                                     1.27339
+vp                                         0.9
+vin#branch                                   0
+vdd#branch                        -0.000121204
+
+ Reference value :  0.00000e+00
+No. of Data Rows : 3114
+
+  Measurements for Transient Analysis
+
+peak_v              =  1.00524e+00 at=  4.83500e-08
+late_hi_v           =  9.99999e-01 at=  2.33750e-07
+late_lo_v           =  9.99999e-01 at=  2.02850e-07
+idle_v              =  9.00000e-01
+idle_a              =  -1.21204e-04
+out_10ns            =  9.00000e-01
+out_12ns            =  9.00190e-01
+out_15ns            =  9.06479e-01
+out_20ns            =  9.27507e-01
+out_25ns            =  9.53297e-01
+out_30ns            =  9.76143e-01
+out_35ns            =  9.92073e-01
+out_40ns            =  1.00101e+00
+out_45ns            =  1.00469e+00
+out_50ns            =  1.00513e+00
+out_55ns            =  1.00397e+00
+out_60ns            =  1.00235e+00
+out_65ns            =  1.00093e+00
+out_70ns            =  9.99992e-01
+out_75ns            =  9.99540e-01
+out_80ns            =  9.99446e-01
+out_85ns            =  9.99550e-01
+out_90ns            =  9.99722e-01
+out_95ns            =  9.99879e-01
+out_100ns           =  9.99986e-01
+out_110ns           =  1.00006e+00
+out_120ns           =  1.00003e+00
+out_130ns           =  1.00000e+00
+out_140ns           =  9.99993e-01
+out_150ns           =  9.99996e-01
+out_160ns           =  9.99999e-01
+out_180ns           =  1.00000e+00
+out_200ns           =  9.99999e-01
+out_220ns           =  9.99999e-01
+out_240ns           =  9.99999e-01
+out_260ns           =  9.99999e-01
+out_280ns           =  9.99999e-01
+out_300ns           =  9.99999e-01
+
+
+Total analysis time (seconds) = 0.1425
+
+Total elapsed time (seconds) = 0.178 
+
+Total DRAM available =  256.000 MB.
+DRAM currently available =  128.000 MB.
+Maximum ngspice program size = 0 bytes.
+Current ngspice program size = 0 bytes.
+fopen(&quot;/proc/%d/statm&quot;): No such file or directory
+
+Shared ngspice pages = 0 bytes.
+Text (code) pages = 0 bytes.
+Stack = 0 bytes.
+Library pages = 0 bytes.
+</pre></details><details><summary>复测　16 pF　·　日志 11</summary><pre>ChipSkills | sandboxed run
+.temp 27
+.options reltol=1e-6 vntol=1e-9 abstol=1e-14
+.model Tn NMOS (LEVEL=1 VTO=0.45 KP=200u LAMBDA=0.04)
+.model Tp PMOS (LEVEL=1 VTO=-0.45 KP=100u LAMBDA=0.04)
+VDD rail 0 1.8
+Iref rail bias 12u
+M8 bias bias 0 0 Tn W=10u L=1u
+M5 tail bias 0 0 Tn W=10u L=1u
+M1 vd vm tail 0 Tn W=16u L=1u
+M2 vx vp tail 0 Tn W=16u L=1u
+M3 vd vd rail rail Tp W=20u L=1u
+M4 vx vd rail rail Tp W=20u L=1u
+M6 out vx rail rail Tp W=320u L=1u
+M7 out bias 0 0 Tn W=80u L=1u
+CC vx out 2.5p
+CL out 0 16p
+VIN vp 0 DC 0.9 AC 1
+Ebuf sense 0 out 0 1
+Rfb sense vm 1Meg
+Cfb vm 0 10k
+.ac dec 200 1 1G
+.meas ac vlow FIND v(out) AT=1
+.meas ac gain_db FIND vdb(out) AT=1
+.meas ac cross_hz WHEN vdb(out)=0 FALL=1
+.meas ac phase_rad FIND vp(out) WHEN vdb(out)=0 FALL=1
+.end
+
+Warning: can&#39;t find the initialization file spinit.
+
+Note: No compatibility mode selected!
+
+
+Circuit: chipskills | sandboxed run
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  1.00000e+00
+No. of Data Rows : 1801
+
+  Measurements for AC Analysis
+
+vlow                =  1.44741e+05
+gain_db             =  1.03212e+02
+cross_hz            =   1.14880e+07
+phase_rad           =  -2.06689e+00
+
+
+Total analysis time (seconds) = 0.1015
+
+Total elapsed time (seconds) = 0.156 
+
+Total DRAM available =  256.000 MB.
+DRAM currently available =  128.000 MB.
+Maximum ngspice program size = 0 bytes.
+Current ngspice program size = 0 bytes.
+fopen(&quot;/proc/%d/statm&quot;): No such file or directory
+
+Shared ngspice pages = 0 bytes.
+Text (code) pages = 0 bytes.
+Stack = 0 bytes.
+Library pages = 0 bytes.
+</pre></details><details><summary>复测　16 pF　·　日志 12</summary><pre>ChipSkills | sandboxed run
+.temp 27
+.options reltol=1e-6 vntol=1e-9 abstol=1e-14
+.model Tn NMOS (LEVEL=1 VTO=0.45 KP=200u LAMBDA=0.04)
+.model Tp PMOS (LEVEL=1 VTO=-0.45 KP=100u LAMBDA=0.04)
+VDD rail 0 1.8
+Iref rail bias 12u
+M8 bias bias 0 0 Tn W=10u L=1u
+M5 tail bias 0 0 Tn W=10u L=1u
+M1 vd out tail 0 Tn W=16u L=1u
+M2 vx vp tail 0 Tn W=16u L=1u
+M3 vd vd rail rail Tp W=20u L=1u
+M4 vx vd rail rail Tp W=20u L=1u
+M6 out vx rail rail Tp W=320u L=1u
+M7 out bias 0 0 Tn W=80u L=1u
+CC vx out 2.5p
+CL out 0 16p
+VIN vp 0 PWL(0 0.9 10n 0.9 11n 1 310n 1)
+.tran 0.1n 310n 0 0.1n
+.meas tran peak_v MAX v(out) FROM=10n TO=300n
+.meas tran late_hi_v MAX v(out) FROM=200n TO=300n
+.meas tran late_lo_v MIN v(out) FROM=200n TO=300n
+.meas tran idle_v FIND v(out) AT=5n
+.meas tran idle_a FIND i(VDD) AT=5n
+.meas tran out_10ns FIND v(out) AT=10n
+.meas tran out_12ns FIND v(out) AT=12n
+.meas tran out_15ns FIND v(out) AT=15n
+.meas tran out_20ns FIND v(out) AT=20n
+.meas tran out_25ns FIND v(out) AT=25n
+.meas tran out_30ns FIND v(out) AT=30n
+.meas tran out_35ns FIND v(out) AT=35n
+.meas tran out_40ns FIND v(out) AT=40n
+.meas tran out_45ns FIND v(out) AT=45n
+.meas tran out_50ns FIND v(out) AT=50n
+.meas tran out_55ns FIND v(out) AT=55n
+.meas tran out_60ns FIND v(out) AT=60n
+.meas tran out_65ns FIND v(out) AT=65n
+.meas tran out_70ns FIND v(out) AT=70n
+.meas tran out_75ns FIND v(out) AT=75n
+.meas tran out_80ns FIND v(out) AT=80n
+.meas tran out_85ns FIND v(out) AT=85n
+.meas tran out_90ns FIND v(out) AT=90n
+.meas tran out_95ns FIND v(out) AT=95n
+.meas tran out_100ns FIND v(out) AT=100n
+.meas tran out_110ns FIND v(out) AT=110n
+.meas tran out_120ns FIND v(out) AT=120n
+.meas tran out_130ns FIND v(out) AT=130n
+.meas tran out_140ns FIND v(out) AT=140n
+.meas tran out_150ns FIND v(out) AT=150n
+.meas tran out_160ns FIND v(out) AT=160n
+.meas tran out_180ns FIND v(out) AT=180n
+.meas tran out_200ns FIND v(out) AT=200n
+.meas tran out_220ns FIND v(out) AT=220n
+.meas tran out_240ns FIND v(out) AT=240n
+.meas tran out_260ns FIND v(out) AT=260n
+.meas tran out_280ns FIND v(out) AT=280n
+.meas tran out_300ns FIND v(out) AT=300n
+.end
+
+Warning: can&#39;t find the initialization file spinit.
+
+Note: No compatibility mode selected!
+
+
+Circuit: chipskills | sandboxed run
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+rail                                       1.8
+bias                                  0.558341
+tail                                  0.390015
+vd                                      1.2736
+out                                        0.9
+vx                                     1.27339
+vp                                         0.9
+vin#branch                                   0
+vdd#branch                        -0.000121204
+
+ Reference value :  0.00000e+00
+No. of Data Rows : 3114
+
+  Measurements for Transient Analysis
+
+peak_v              =  1.00308e+00 at=  5.73500e-08
+late_hi_v           =  9.99999e-01 at=  2.05450e-07
+late_lo_v           =  9.99999e-01 at=  2.42450e-07
+idle_v              =  9.00000e-01
+idle_a              =  -1.21204e-04
+out_10ns            =  9.00000e-01
+out_12ns            =  8.99927e-01
+out_15ns            =  9.04603e-01
+out_20ns            =  9.20951e-01
+out_25ns            =  9.41893e-01
+out_30ns            =  9.62387e-01
+out_35ns            =  9.79071e-01
+out_40ns            =  9.90783e-01
+out_45ns            =  9.97937e-01
+out_50ns            =  1.00161e+00
+out_55ns            =  1.00296e+00
+out_60ns            =  1.00296e+00
+out_65ns            =  1.00232e+00
+out_70ns            =  1.00151e+00
+out_75ns            =  1.00079e+00
+out_80ns            =  1.00027e+00
+out_85ns            =  9.99963e-01
+out_90ns            =  9.99823e-01
+out_95ns            =  9.99793e-01
+out_100ns           =  9.99824e-01
+out_110ns           =  9.99929e-01
+out_120ns           =  9.99995e-01
+out_130ns           =  1.00001e+00
+out_140ns           =  1.00001e+00
+out_150ns           =  1.00000e+00
+out_160ns           =  9.99999e-01
+out_180ns           =  9.99999e-01
+out_200ns           =  9.99999e-01
+out_220ns           =  9.99999e-01
+out_240ns           =  9.99999e-01
+out_260ns           =  9.99999e-01
+out_280ns           =  9.99999e-01
+out_300ns           =  9.99999e-01
+
+
+Total analysis time (seconds) = 0.1427
+
+Total elapsed time (seconds) = 0.180 
+
+Total DRAM available =  256.000 MB.
+DRAM currently available =  128.000 MB.
+Maximum ngspice program size = 0 bytes.
+Current ngspice program size = 0 bytes.
+fopen(&quot;/proc/%d/statm&quot;): No such file or directory
+
+Shared ngspice pages = 0 bytes.
+Text (code) pages = 0 bytes.
+Stack = 0 bytes.
+Library pages = 0 bytes.
+</pre></details></section><footer><h3>复验条件</h3>输入管宽度 · µm 16　/　参考电流 · µA 12　/　补偿电容 · pF 2.5<p>计划 SHA-256　27ee1d1fdf20dfadd3d5a115eda2deb697d6e30f0da444d3527393fc3e2c72f7</p><p>结果限定于所附网表、模型、激励和工况。确认实际设计前另行检查工艺角、温度、失配及版图影响。</p></footer></main><script>const buttons=[...document.querySelectorAll("nav button")];buttons.forEach((b,i)=>b.onclick=()=>{buttons.forEach((x,j)=>x.setAttribute("aria-pressed",String(j===i)));document.querySelectorAll("section").forEach((x,j)=>x.hidden=j!==i)})</script></body></html>

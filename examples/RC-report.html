@@ -1,0 +1,205 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline';base-uri 'none';form-action 'none'"><title>芯构 · 仿真对照报告</title><style>*{box-sizing:border-box}body{margin:0;background:#edf2f0;color:#193d35;font:15px/1.6 "Segoe UI","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}main{max-width:960px;margin:28px auto;background:white;border:1px solid #dae5df;border-radius:16px;overflow:hidden}header,section,footer,nav{padding:22px 36px}header{background:#103e35;color:white;padding-block:28px}header .line{color:#bde1d2;font-size:14px}.line,nav,.meta,.plotTitle{display:flex;align-items:center;gap:18px;flex-wrap:wrap}.line{justify-content:space-between}h1{margin:24px 0 4px;font-size:29px;line-height:1.35}h2{font-size:19px;margin:0}h3{font-size:16px;margin:24px 0 8px}.meta{margin-top:20px;border-top:1px solid #447168;padding-top:15px}.meta span{flex:1;color:#bddad1;font-size:13px}.meta b{display:block;font-size:22px;font-weight:600;color:white}nav{gap:8px;padding-bottom:0}button{background:white;border:1px solid #cadad3;color:#235647;font:inherit;padding:6px 19px;border-radius:7px;cursor:pointer}button[aria-pressed=true]{background:#126551;color:white;border-color:#126551}table{white-space:nowrap;width:100%;border-collapse:collapse;text-align:right;font-size:14px}th,td{padding:8px 14px;border-bottom:1px solid #e5eeea}th:first-child,td:first-child{text-align:left}th{background:#f1f6f3;font-weight:500}.compareScroll{overflow:auto;margin-top:12px}.miss{color:#a23d22;background:#fff2e8;font-weight:650}.pass{color:#08745d;font-weight:650}.baseline{color:#b05223}.plotTitle{margin-top:22px;font-size:14px}.plotTitle span:last-child{margin-left:auto}svg{display:block;width:100%;fill:#57776d;font-size:13px}summary{cursor:pointer;color:#18614f;padding:8px 0;border-top:1px solid #e0ebe5}pre{max-height:360px;overflow:auto;background:#f4f7f6;padding:12px;font-size:12px}.note,small,footer{color:#637970;font-size:13px}footer{overflow-wrap:anywhere;background:#f4f8f5}footer h3{margin:0 0 8px}@media(max-width:650px){main{margin:0;border-radius:0}header,section,footer,nav{padding:16px}nav{padding-bottom:0}h1{font-size:23px}.meta{gap:10px}.meta b{font-size:16px}.meta span{flex:auto}.line,.plotTitle{gap:7px;font-size:12px}td,th{font-size:12px;padding:7px 6px}svg{font-size:18px}button{font-size:13px}}</style><body><main><header><div class="line"><strong>芯构　/　ChipSkills</strong><span>仿真对照报告　·　1.0</span></div><h1>RC · 双负载复测</h1><div>r_ohm　1000 → 500</div><div class="meta"><span>工况通过<b>1 / 2 → 2 / 2</b></span><span>逐项通过<b>1 / 2 → 2 / 2</b></span><span>两轮分析<b>4 次</b></span></div></header><nav><button aria-pressed="false">C100</button><button aria-pressed="true">C200</button></nav><section hidden><div class="line"><h2>C100　逐项验收</h2><span>通过 → 通过</span></div><div class="compareScroll"><table><thead><tr><th>验收指标</th><th>门限</th><th>基线</th><th>复测</th><th>复测裕量</th></tr></thead><tbody><tr><td>v100</td><td>≥ 0.6</td><td class="">0.632119</td><td class="pass">0.864664</td><td>+0.264664</td></tr></tbody></table></div><p class="note">裕量为实测值与门限在合格方向上的差值。负数表示未达到要求。</p><h3>原始网表与日志</h3><details><summary>基线　C100　·　日志 1</summary><pre>ChipSkills | sandboxed run
+* ChipSkills RC
+V1 in 0 PULSE(0 1 0 1n 1n 2m 4m)
+R1 in out 1000
+C1 out 0 100n
+.tran 0.2u 500u
+.meas tran v100 FIND v(out) AT=100u
+.end
+
+Warning: can&#39;t find the initialization file spinit.
+
+Note: No compatibility mode selected!
+
+
+Circuit: chipskills | sandboxed run
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+in                                           0
+out                                          0
+v1#branch                                    0
+
+ Reference value :  0.00000e+00
+No. of Data Rows : 2520
+
+  Measurements for Transient Analysis
+
+v100                =  6.32119e-01
+
+
+Total analysis time (seconds) = 0.1313
+
+Total elapsed time (seconds) = 0.167 
+
+Total DRAM available =  256.000 MB.
+DRAM currently available =  128.000 MB.
+Maximum ngspice program size = 0 bytes.
+Current ngspice program size = 0 bytes.
+fopen(&quot;/proc/%d/statm&quot;): No such file or directory
+
+Shared ngspice pages = 0 bytes.
+Text (code) pages = 0 bytes.
+Stack = 0 bytes.
+Library pages = 0 bytes.
+</pre></details><details><summary>复测　C100　·　日志 3</summary><pre>ChipSkills | sandboxed run
+* ChipSkills RC
+V1 in 0 PULSE(0 1 0 1n 1n 2m 4m)
+R1 in out 500
+C1 out 0 100n
+.tran 0.2u 500u
+.meas tran v100 FIND v(out) AT=100u
+.end
+
+Warning: can&#39;t find the initialization file spinit.
+
+Note: No compatibility mode selected!
+
+
+Circuit: chipskills | sandboxed run
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+in                                           0
+out                                          0
+v1#branch                                    0
+
+ Reference value :  0.00000e+00
+No. of Data Rows : 2520
+
+  Measurements for Transient Analysis
+
+v100                =  8.64664e-01
+
+
+Total analysis time (seconds) = 0.0886
+
+Total elapsed time (seconds) = 0.120 
+
+Total DRAM available =  256.000 MB.
+DRAM currently available =  128.000 MB.
+Maximum ngspice program size = 0 bytes.
+Current ngspice program size = 0 bytes.
+fopen(&quot;/proc/%d/statm&quot;): No such file or directory
+
+Shared ngspice pages = 0 bytes.
+Text (code) pages = 0 bytes.
+Stack = 0 bytes.
+Library pages = 0 bytes.
+</pre></details></section><section ><div class="line"><h2>C200　逐项验收</h2><span>未过 → 通过</span></div><div class="compareScroll"><table><thead><tr><th>验收指标</th><th>门限</th><th>基线</th><th>复测</th><th>复测裕量</th></tr></thead><tbody><tr><td>v100</td><td>≥ 0.6</td><td class="miss">0.393468</td><td class="pass">0.632119</td><td>+0.032119</td></tr></tbody></table></div><p class="note">裕量为实测值与门限在合格方向上的差值。负数表示未达到要求。</p><h3>原始网表与日志</h3><details><summary>基线　C200　·　日志 2</summary><pre>ChipSkills | sandboxed run
+* ChipSkills RC
+V1 in 0 PULSE(0 1 0 1n 1n 2m 4m)
+R1 in out 1000
+C1 out 0 200n
+.tran 0.2u 500u
+.meas tran v100 FIND v(out) AT=100u
+.end
+
+Warning: can&#39;t find the initialization file spinit.
+
+Note: No compatibility mode selected!
+
+
+Circuit: chipskills | sandboxed run
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+in                                           0
+out                                          0
+v1#branch                                    0
+
+ Reference value :  0.00000e+00
+No. of Data Rows : 2520
+
+  Measurements for Transient Analysis
+
+v100                =  3.93468e-01
+
+
+Total analysis time (seconds) = 0.1107
+
+Total elapsed time (seconds) = 0.157 
+
+Total DRAM available =  256.000 MB.
+DRAM currently available =  128.000 MB.
+Maximum ngspice program size = 0 bytes.
+Current ngspice program size = 0 bytes.
+fopen(&quot;/proc/%d/statm&quot;): No such file or directory
+
+Shared ngspice pages = 0 bytes.
+Text (code) pages = 0 bytes.
+Stack = 0 bytes.
+Library pages = 0 bytes.
+</pre></details><details><summary>复测　C200　·　日志 4</summary><pre>ChipSkills | sandboxed run
+* ChipSkills RC
+V1 in 0 PULSE(0 1 0 1n 1n 2m 4m)
+R1 in out 500
+C1 out 0 200n
+.tran 0.2u 500u
+.meas tran v100 FIND v(out) AT=100u
+.end
+
+Warning: can&#39;t find the initialization file spinit.
+
+Note: No compatibility mode selected!
+
+
+Circuit: chipskills | sandboxed run
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+in                                           0
+out                                          0
+v1#branch                                    0
+
+ Reference value :  0.00000e+00
+No. of Data Rows : 2520
+
+  Measurements for Transient Analysis
+
+v100                =  6.32119e-01
+
+
+Total analysis time (seconds) = 0.0841
+
+Total elapsed time (seconds) = 0.115 
+
+Total DRAM available =  256.000 MB.
+DRAM currently available =  128.000 MB.
+Maximum ngspice program size = 0 bytes.
+Current ngspice program size = 0 bytes.
+fopen(&quot;/proc/%d/statm&quot;): No such file or directory
+
+Shared ngspice pages = 0 bytes.
+Text (code) pages = 0 bytes.
+Stack = 0 bytes.
+Library pages = 0 bytes.
+</pre></details></section><footer><h3>复验条件</h3>r_ohm 500<p>计划 SHA-256　c79bdb16685fdfc2fc2f406bfa784745534971abe29a073e0fefcd03d5648c2f</p><p>结果限定于所附网表、模型、激励和工况。确认实际设计前另行检查工艺角、温度、失配及版图影响。</p></footer></main><script>const buttons=[...document.querySelectorAll("nav button")];buttons.forEach((b,i)=>b.onclick=()=>{buttons.forEach((x,j)=>x.setAttribute("aria-pressed",String(j===i)));document.querySelectorAll("section").forEach((x,j)=>x.hidden=j!==i)})</script></body></html>
