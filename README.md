@@ -1,8 +1,8 @@
 # ChipSkills · AI 电路设计工作流
 
-芯构工具箱 06 ｜ 在浏览器里把 Skill、SPICE 仿真和复测连到一起。
+芯构工具箱 05 ｜ 在浏览器里把 Skill、SPICE 仿真和复测连到一起。
 
-**[下载 ChipSkills 1.0.0 读者包（ZIP）](https://github.com/ChipArch2026/ChipSkills/releases/download/v1.0.0/ChipSkills-1.0.0-Reader.zip)**　·　[查看版本与校验值](https://github.com/ChipArch2026/ChipSkills/releases/tag/v1.0.0)
+[芯构官网](https://chiparch.com.cn/chipskills.html)　·　**[下载 ChipSkills 1.0.1 读者包（ZIP）](https://github.com/ChipArch2026/ChipSkills/releases/download/v1.0.1/ChipSkills-1.0.1-Reader.zip)**　·　[查看版本与校验值](https://github.com/ChipArch2026/ChipSkills/releases/tag/v1.0.1)
 
 用同一套测试台和工况比较两版设计。你可以自己给出参数，也可以让 Skill 根据基线仿真结果在允许值里选参，复测后再逐项核对预测和裕量。
 
